@@ -27,10 +27,10 @@ description: 行业活动与线上共学的「嚼碎版」笔记：Bittensor、R
   </div>
 
   <div class="w3-timeline__group" id="r05">
-    <div class="w3-timeline__date"><b class="w3-round w3-num">R05</b>11.10–23<small>Bittensor · 线上共学中</small></div>
+    <div class="w3-timeline__date"><b class="w3-round w3-num">R05</b>11.10–23<small>Bittensor · 已结营</small></div>
     <div class="w3-timeline__items">
       <a class="w3-note" href="bittensor-study-camp/">
-        <div class="w3-note__meta"><span class="w3-chip">11.17 更新</span><span>去中心化 AI · 本地实操</span></div>
+        <div class="w3-note__meta"><span class="w3-chip">11.25 更新</span><span>去中心化 AI · 结营复盘</span></div>
         <p class="w3-note__title">Bittensor 共学：从子网规则到本地 Miner</p>
         <p class="w3-note__desc">Owner、Miner、Validator 与 Yuma 怎样接起来；TAO 和 alpha 怎么区分；从概念题、钱包与工具，一路到 Docker、WSL 和本地教学链。</p>
         <div class="w3-tags"><span>#Bittensor</span><span>#Subnet</span><span>#Miner</span><span>#Docker</span></div>
@@ -128,7 +128,7 @@ description: 行业活动与线上共学的「嚼碎版」笔记：Bittensor、R
 |---|---|
 | **Agent 怎么花钱、怎么被管住** | [路演夜 · Text Permit](pitch-night.md) · [Day 2 下午 · 信任边界圆桌](ethshenzhen-2026/day2-afternoon.md#part-5) · [Day 1 · FluxA](ethshenzhen-2026/day1-workshops.md#part-3) |
 | **钱包和资产安全** | [Vitalik 专篇 · 多签与设备隔离](ethshenzhen-2026/vitalik-ai-security.md#wallets) · [Day 1 · OSKey](ethshenzhen-2026/day1-workshops.md#part-1) · [获奖项目 Nokia Wallet](ethshenzhen-2026/day2-afternoon.md#part-7) |
-| **去中心化 AI 与子网** | [Bittensor 共学笔记](bittensor-study-camp.md) · [我的学习进度](bittensor-study-camp.md#my-progress) |
+| **去中心化 AI 与子网** | [Bittensor 共学笔记](bittensor-study-camp.md) · [结营复盘](bittensor-study-camp.md#camp-review) |
 | **事件驱动的链上自动化** | [Reactive 共学笔记](reactive-network.md) · [合约费用与欠款](reactive-network.md#fees) |
 | **Windows 上搭开发环境** | [Bittensor · 环境排错](bittensor-study-camp.md#environment) · [Reactive · Foundry 练习](reactive-network.md#my-progress) |
 | **链上隐私** | [Day 2 上午 · Winderica & Nym](ethshenzhen-2026/day2-morning.md#part-2) |

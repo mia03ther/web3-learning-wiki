@@ -34,8 +34,8 @@ hide:
     <header class="lp-round__head">
       <p class="lp-round__no w3-num">11 月</p>
       <h2 class="lp-h2" id="lp-latest">这两周在学什么</h2>
-      <p class="lp-round__when"><span class="w3-num">11.17 更新</span>　Bittensor × Reactive　·　线上共学中</p>
-      <p class="lp-lede">最近一边学 Bittensor，一边开始 Reactive 的跨链自动化。本地教学链和 Miner 已经启动，Reactive 做完了环境准备、用例卡和费用实测。把学到的概念、踩过的环境坑和下一步要做的事都放进来了，ETHShenzhen 的旧笔记也补了些细节。</p>
+      <p class="lp-round__when"><span class="w3-num">11.25 更新</span>　Bittensor × Reactive　·　线上共学中</p>
+      <p class="lp-lede">最近一边学 Bittensor，一边开始 Reactive 的跨链自动化。Bittensor 补上了 14 天收获、Docker 实操与结营避坑复盘；Reactive 做完了环境准备、用例卡和费用实测。把学到的概念、踩过的环境坑和下一步要做的事都放进来了，ETHShenzhen 的旧笔记也补了些细节。</p>
       <p class="lp-links"><a class="lp-link" href="field-notes/">全部活动与共学笔记</a></p>
     </header>
     <ol class="lp-reports">
@@ -55,7 +55,7 @@ hide:
     </header>
     <ol class="lp-calendar">
       <li><a href="field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">线上共学 · 进行中</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 篇</span></a></li>
-      <li><a href="field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor 第二期共学营</span><span class="lp-calendar__type">线上共学 · 进行中</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 篇</span></a></li>
+      <li><a href="field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor 第二期共学营</span><span class="lp-calendar__type">线上共学 · 已结营</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">大会 · 黑客松</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 篇</span></a></li>
       <li><a href="field-notes/rustchinaconf-2026/"><span class="lp-calendar__r w3-num">R03</span><span class="lp-calendar__name">RustChinaConf 2026</span><span class="lp-calendar__type">大会 · 志愿者</span><span class="lp-calendar__date w3-num">10.15 – 17</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/#r02"><span class="lp-calendar__r w3-num">R02</span><span class="lp-calendar__name">Monad Metropolis 深圳</span><span class="lp-calendar__type">黑客松宣讲 · 路演</span><span class="lp-calendar__date w3-num">09.26</span><span class="lp-calendar__n">2 篇</span></a></li>

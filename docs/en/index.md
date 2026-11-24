@@ -34,8 +34,8 @@ hide:
     <header class="lp-round__head">
       <p class="lp-round__no w3-num">NOV</p>
       <h2 class="lp-h2" id="lp-latest">What I have been learning</h2>
-      <p class="lp-round__when"><span class="w3-num">Updated 11.17</span>　Bittensor × Reactive　·　camps in progress</p>
-      <p class="lp-lede">The Bittensor local teaching chain and miner are running. Reactive environment checks, a use-case card and fee queries are done; deployment comes next. New Chinese notes collect the concepts, setup problems and actual progress, alongside additions to the ETHShenzhen sessions.</p>
+      <p class="lp-round__when"><span class="w3-num">Updated 11.25</span>　Bittensor × Reactive　·　study notes and wrap-up</p>
+      <p class="lp-lede">Bittensor now includes a 14-day wrap-up, local endpoint checks, code fixes and Docker troubleshooting, with outstanding validation listed. Reactive environment checks, a use-case card and fee queries are done; deployment comes next. New Chinese notes collect the concepts, setup problems and actual progress, alongside additions to the ETHShenzhen sessions.</p>
       <p class="lp-links"><a class="lp-link" href="field-notes/">All events and study camps</a></p>
     </header>
     <ol class="lp-reports">
@@ -55,7 +55,7 @@ hide:
     </header>
     <ol class="lp-calendar">
       <li><a href="../field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">Online · in progress</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 note</span></a></li>
-      <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor Study Camp #2</span><span class="lp-calendar__type">Online · in progress</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 note</span></a></li>
+      <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor Study Camp #2</span><span class="lp-calendar__type">Online · completed</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">Conference · hackathon</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 notes</span></a></li>
       <li><a href="field-notes/rustchinaconf-2026/"><span class="lp-calendar__r w3-num">R03</span><span class="lp-calendar__name">RustChinaConf 2026</span><span class="lp-calendar__type">Conference · volunteer</span><span class="lp-calendar__date w3-num">10.15 – 17</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="field-notes/#r02"><span class="lp-calendar__r w3-num">R02</span><span class="lp-calendar__name">Monad Metropolis Shenzhen</span><span class="lp-calendar__type">Hackathon talks · demos</span><span class="lp-calendar__date w3-num">09.26</span><span class="lp-calendar__n">2 notes</span></a></li>

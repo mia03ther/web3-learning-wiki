@@ -26,7 +26,7 @@ Notes from events I went to, written up for friends in a group chat. Online stud
   </div>
 
   <div class="w3-timeline__group" id="r05">
-    <div class="w3-timeline__date"><b class="w3-round w3-num">R05</b>11.10–23<small>Bittensor · online, in progress</small></div>
+    <div class="w3-timeline__date"><b class="w3-round w3-num">R05</b>11.10–23<small>Bittensor · completed</small></div>
     <div class="w3-timeline__items">
       <a class="w3-note" href="../../field-notes/bittensor-study-camp/">
         <div class="w3-note__meta"><span class="w3-chip">Nov 17 update</span><span>In Chinese · decentralized AI</span></div>
