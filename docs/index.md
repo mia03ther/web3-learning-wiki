@@ -34,11 +34,12 @@ hide:
     <header class="lp-round__head">
       <p class="lp-round__no w3-num">11 月</p>
       <h2 class="lp-h2" id="lp-latest">这两周在学什么</h2>
-      <p class="lp-round__when"><span class="w3-num">11.25 更新</span>　Bittensor × Reactive　·　线上共学中</p>
+      <p class="lp-round__when"><span class="w3-num">11.29 更新</span>　Bittensor × Reactive　·　线上共学中</p>
       <p class="lp-lede">最近一边学 Bittensor，一边开始 Reactive 的跨链自动化。Bittensor 补上了 14 天收获、Docker 实操与结营避坑复盘；Reactive 做完了环境准备、用例卡和费用实测。把学到的概念、踩过的环境坑和下一步要做的事都放进来了，ETHShenzhen 的旧笔记也补了些细节。</p>
       <p class="lp-links"><a class="lp-link" href="field-notes/">全部活动与共学笔记</a></p>
     </header>
     <ol class="lp-reports">
+      <li><a href="field-notes/bittensor-federation-china/"><span class="lp-reports__k w3-num">R07 · 11.28</span><span class="lp-reports__t">Bittensor 中文社区深圳见面会</span><span class="lp-reports__d">社区启动、Axonry 权重编辑、OpenRoboto，以及 Agent 的结果怎么验收。</span></a></li>
       <li><a href="field-notes/reactive-network/"><span class="lp-reports__k w3-num">R06 · REACTIVE</span><span class="lp-reports__t">链上事件怎样变成自动回调</span><span class="lp-reports__d">Omni 新写法，balance / reserves / debt，D1 用例卡与 D2 费用实测</span></a></li>
       <li><a href="field-notes/bittensor-study-camp/"><span class="lp-reports__k w3-num">R05 · BITTENSOR</span><span class="lp-reports__t">从子网规则到本地 Miner</span><span class="lp-reports__d">矿工与验证者怎样协作，TAO 与 alpha，Windows / WSL / Docker 环境排错</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/day2-afternoon/"><span class="lp-reports__k w3-num">R04 · 补记</span><span class="lp-reports__t">AI 开发与数据资产，继续往下拆</span><span class="lp-reports__d">上下文怎么给，数据贡献怎么追溯，企业 AI 的效果怎么量</span></a></li>
@@ -54,6 +55,7 @@ hide:
       <p class="lp-lede">线下活动和线上共学都记成一站，边学边补。</p>
     </header>
     <ol class="lp-calendar">
+      <li><a href="field-notes/bittensor-federation-china/"><span class="lp-calendar__r w3-num">R07</span><span class="lp-calendar__name">Bittensor 中文社区深圳见面会</span><span class="lp-calendar__type">深圳 · 见面会</span><span class="lp-calendar__date w3-num">11.28</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">线上共学 · 进行中</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor 第二期共学营</span><span class="lp-calendar__type">线上共学 · 已结营</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">大会 · 黑客松</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 篇</span></a></li>

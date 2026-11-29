@@ -124,6 +124,7 @@ plugins:
             AI 辅助开发: AI-assisted Development
             开发者工具: Developer Tools
             现场笔记: Field Notes
+            Bittensor 中文社区深圳见面会: Federation Connect Shenzhen
             Reactive 共学与链上自动化: Reactive Camp & On-chain Automation
             Bittensor 共学与本地 Miner: Bittensor Camp & Local Miner
             ETHShenzhen 2026: ETHShenzhen 2026
@@ -204,6 +205,7 @@ nav:
       - 开发者工具: devtools/index.md
   - 现场笔记:
       - field-notes/index.md
+      - Bittensor 中文社区深圳见面会: field-notes/bittensor-federation-china.md
       - Reactive 共学与链上自动化: field-notes/reactive-network.md
       - Bittensor 共学与本地 Miner: field-notes/bittensor-study-camp.md
       - ETHShenzhen 2026:

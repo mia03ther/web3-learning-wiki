@@ -34,11 +34,12 @@ hide:
     <header class="lp-round__head">
       <p class="lp-round__no w3-num">NOV</p>
       <h2 class="lp-h2" id="lp-latest">What I have been learning</h2>
-      <p class="lp-round__when"><span class="w3-num">Updated 11.25</span>　Bittensor × Reactive　·　study notes and wrap-up</p>
+      <p class="lp-round__when"><span class="w3-num">Updated 11.29</span>　Bittensor × Reactive　·　study notes and wrap-up</p>
       <p class="lp-lede">Bittensor now includes a 14-day wrap-up, local endpoint checks, code fixes and Docker troubleshooting, with outstanding validation listed. Reactive environment checks, a use-case card and fee queries are done; deployment comes next. New Chinese notes collect the concepts, setup problems and actual progress, alongside additions to the ETHShenzhen sessions.</p>
       <p class="lp-links"><a class="lp-link" href="field-notes/">All events and study camps</a></p>
     </header>
     <ol class="lp-reports">
+      <li><a href="../field-notes/bittensor-federation-china/"><span class="lp-reports__k w3-num">R07 · 11.28</span><span class="lp-reports__t">Federation Connect Shenzhen</span><span class="lp-reports__d">Community launch, Axonry weight editing, OpenRoboto and feedback for AI agents.</span></a></li>
       <li><a href="../field-notes/reactive-network/"><span class="lp-reports__k w3-num">R06 · REACTIVE</span><span class="lp-reports__t">From on-chain events to callbacks</span><span class="lp-reports__d">Omni APIs, balances and debt, a use-case card and measured Lasna fee parameters</span></a></li>
       <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-reports__k w3-num">R05 · BITTENSOR</span><span class="lp-reports__t">From subnet rules to a local miner</span><span class="lp-reports__d">Miners, validators, TAO and alpha, plus Windows, WSL and Docker setup notes</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/day2-afternoon/"><span class="lp-reports__k w3-num">R04 · UPDATED</span><span class="lp-reports__t">More on AI development and data assets</span><span class="lp-reports__d">Context priorities, data contributions and measuring the real cost of AI workflows</span></a></li>
@@ -54,6 +55,7 @@ hide:
       <p class="lp-lede">Events and online study camps, collected as rounds. Notes grow as I learn.</p>
     </header>
     <ol class="lp-calendar">
+      <li><a href="../field-notes/bittensor-federation-china/"><span class="lp-calendar__r w3-num">R07</span><span class="lp-calendar__name">Federation Connect Shenzhen</span><span class="lp-calendar__type">Shenzhen · meetup</span><span class="lp-calendar__date w3-num">11.28</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="../field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">Online · in progress</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor Study Camp #2</span><span class="lp-calendar__type">Online · completed</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">Conference · hackathon</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 notes</span></a></li>

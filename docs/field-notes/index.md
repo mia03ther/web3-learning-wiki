@@ -14,6 +14,16 @@ description: 行业活动与线上共学的「嚼碎版」笔记：Bittensor、R
 
 <div class="w3-timeline">
 
+  <div class="w3-timeline__group" id="r07">
+    <div class="w3-timeline__date"><b class="w3-round w3-num">R07</b>11.28<small>深圳 · 见面会</small></div>
+    <div class="w3-timeline__items">
+      <a class="w3-note" href="bittensor-federation-china/">
+        <p class="w3-note__title">Bittensor 中文社区深圳见面会</p>
+        <p class="w3-note__desc">社区启动、Axonry 权重编辑、OpenRoboto，以及 Agent 的结果怎么验收。</p>
+      </a>
+    </div>
+  </div>
+
   <div class="w3-timeline__group" id="r06">
     <div class="w3-timeline__date"><b class="w3-round w3-num">R06</b>11.16–29<small>Reactive · 线上共学中</small></div>
     <div class="w3-timeline__items">

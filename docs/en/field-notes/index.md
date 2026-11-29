@@ -14,6 +14,16 @@ Notes from events I went to, written up for friends in a group chat. Online stud
 
 <div class="w3-timeline">
 
+  <div class="w3-timeline__group" id="r07">
+    <div class="w3-timeline__date"><b class="w3-round w3-num">R07</b>11.28<small>Shenzhen · meetup</small></div>
+    <div class="w3-timeline__items">
+      <a class="w3-note" href="../../field-notes/bittensor-federation-china/">
+        <p class="w3-note__title">Federation Connect Shenzhen</p>
+        <p class="w3-note__desc">Community launch, Axonry weight editing, OpenRoboto and feedback for AI agents.</p>
+      </a>
+    </div>
+  </div>
+
   <div class="w3-timeline__group" id="r06">
     <div class="w3-timeline__date"><b class="w3-round w3-num">R06</b>11.16–29<small>Reactive · online, in progress</small></div>
     <div class="w3-timeline__items">
