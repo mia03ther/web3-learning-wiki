@@ -15,7 +15,7 @@ hide:
       <p class="lp-hero__now"><span>最近在筹划</span>寒假的香港访学活动 · Consensus Hong Kong 2027</p>
       <div class="lp-hero__actions">
         <a class="lp-btn" href="start/">从入门到入土喵</a>
-        <a class="lp-link" href="changelog/">v3.4 更新了什么？？</a>
+        <a class="lp-link" href="changelog/">v3.4.4 更新了什么？？</a>
       </div>
     </div>
     <figure class="lp-postcard">
@@ -32,18 +32,17 @@ hide:
 <section class="lp-section" aria-labelledby="lp-latest">
   <div class="lp-wrap lp-round">
     <header class="lp-round__head">
-      <p class="lp-round__no w3-num">11 月</p>
-      <h2 class="lp-h2" id="lp-latest">这两周在学什么</h2>
-      <p class="lp-round__when"><span class="w3-num">11.29 更新</span>　Bittensor × Reactive　·　线上共学中</p>
-      <p class="lp-lede">最近一边学 Bittensor，一边开始 Reactive 的跨链自动化。Bittensor 补上了 14 天收获、Docker 实操与结营避坑复盘；Reactive 做完了环境准备、用例卡和费用实测。把学到的概念、踩过的环境坑和下一步要做的事都放进来了，ETHShenzhen 的旧笔记也补了些细节。</p>
-      <p class="lp-links"><a class="lp-link" href="field-notes/">全部活动与共学笔记</a></p>
+      <h2 class="lp-h2" id="lp-latest">这次补了五页</h2>
+      <p class="lp-round__when"><span class="w3-num">2026-12-29</span> · v3.4.4</p>
+      <p class="lp-lede">把本地资料整理进了现场笔记和成长手册。点下面的条目，可以直接跳到新增段落。</p>
+      <p class="lp-links"><a class="lp-link" href="changelog/">查看更新日志</a></p>
     </header>
     <ol class="lp-reports">
-      <li><a href="field-notes/bittensor-federation-china/"><span class="lp-reports__k w3-num">R07 · 11.28</span><span class="lp-reports__t">Bittensor 中文社区深圳见面会</span><span class="lp-reports__d">社区启动、Axonry 权重编辑、OpenRoboto，以及 Agent 的结果怎么验收。</span></a></li>
-      <li><a href="field-notes/reactive-network/"><span class="lp-reports__k w3-num">R06 · REACTIVE</span><span class="lp-reports__t">链上事件怎样变成自动回调</span><span class="lp-reports__d">Omni 新写法，balance / reserves / debt，D1 用例卡与 D2 费用实测</span></a></li>
-      <li><a href="field-notes/bittensor-study-camp/"><span class="lp-reports__k w3-num">R05 · BITTENSOR</span><span class="lp-reports__t">从子网规则到本地 Miner</span><span class="lp-reports__d">矿工与验证者怎样协作，TAO 与 alpha，Windows / WSL / Docker 环境排错</span></a></li>
-      <li><a href="field-notes/ethshenzhen-2026/day2-afternoon/"><span class="lp-reports__k w3-num">R04 · 补记</span><span class="lp-reports__t">AI 开发与数据资产，继续往下拆</span><span class="lp-reports__d">上下文怎么给，数据贡献怎么追溯，企业 AI 的效果怎么量</span></a></li>
-      <li><a href="field-notes/ethshenzhen-2026/day1-demos/"><span class="lp-reports__k w3-num">R04 · DEMOS</span><span class="lp-reports__t">三组相关路演补记</span><span class="lp-reports__d">Agent 的任务验收、资金限额和可核验的执行凭证</span></a></li>
+      <li><a href="field-notes/bittensor-federation-china/#community-onboarding"><span class="lp-reports__t">Bittensor 社区与助教补记</span><span class="lp-reports__d">首次 Onboarding、共学双轨和环境答疑</span></a></li>
+      <li><a href="field-notes/reactive-network/#demo-day"><span class="lp-reports__t">Reactive Demo Day</span><span class="lp-reports__d">七个项目、回调证据和评委反馈</span></a></li>
+      <li><a href="field-notes/monad-hackathon/#project-demos"><span class="lp-reports__t">Monad 路演案例</span><span class="lp-reports__d">Agent 规格审查、预算管理、链上游戏与 Gas 开销</span></a></li>
+      <li><a href="handbook/internship/#campus-career"><span class="lp-reports__t">校园入行与实习</span><span class="lp-reports__d">把岗位兴趣做成能展示的作品</span></a></li>
+      <li><a href="handbook/interview/#practice-map"><span class="lp-reports__t">按岗位准备面试</span><span class="lp-reports__d">合约、前端和后端的练习路线</span></a></li>
     </ol>
   </div>
 </section>

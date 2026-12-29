@@ -15,6 +15,24 @@ The group-chat announcement is taken from here. The notes themselves are in Chin
 <div class="w3-release w3-release--latest" markdown>
 <div class="w3-release__head">
   <span class="w3-release__icon" aria-hidden="true"><img src="../../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
+  <div class="w3-release__name"><b>Version 3.4.4</b><span>Event notes and career practice</span></div>
+  <span class="w3-release__ver">v3.4.4</span>
+  <span class="w3-release__date">2026-12-29</span>
+</div>
+
+- First onboarding call, two study tracks and setup support. [Bittensor community and mentoring](../field-notes/bittensor-federation-china.md#community-onboarding)
+- Seven demos, callback evidence and judge feedback. [Reactive Demo Day](../field-notes/reactive-network.md#demo-day)
+- Agent spec review, budgets, on-chain games and gas costs. [Monad project demos](../field-notes/monad-hackathon.md#project-demos)
+- Turn career exploration into a portfolio sample. [Campus pathways and internships](../handbook/internship.md#campus-career)
+- Practice for contract, frontend and backend roles. [Interview practice by role](../handbook/interview.md#practice-map)
+- Long articles have a collapsible mobile table of contents and a button for copying chapter links.
+</div>
+
+## Previous releases
+
+<div class="w3-release" markdown>
+<div class="w3-release__head">
+  <span class="w3-release__icon" aria-hidden="true"><img src="../../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
   <div class="w3-release__name"><b>Version 3.4</b><span>November study and practice notes</span></div>
   <span class="w3-release__ver">v3.4.3</span>
   <span class="w3-release__date">2026-11-29</span>
@@ -31,8 +49,6 @@ The group-chat announcement is taken from here. The notes themselves are in Chin
 - **Session additions**: more on [AI development and data assets](field-notes/ethshenzhen-2026/day2-afternoon.md) and the [related project demos](field-notes/ethshenzhen-2026/day1-demos.md).
 - **Discovery**: home pages, the six-round index, knowledge pages and English summaries link to the new notes. Corrections and contributions are welcome.
 </div>
-
-## Previous releases
 
 <div class="w3-release" markdown>
 <div class="w3-release__head">

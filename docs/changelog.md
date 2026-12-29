@@ -15,6 +15,24 @@ description: Web3 Learning Wiki 的版本发布记录：每次更新了什么内
 <div class="w3-release w3-release--latest" markdown>
 <div class="w3-release__head">
   <span class="w3-release__icon" aria-hidden="true"><img src="../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
+  <div class="w3-release__name"><b>版本 3.4.4</b><span>活动补记与求职练习</span></div>
+  <span class="w3-release__ver">v3.4.4</span>
+  <span class="w3-release__date">2026-12-29</span>
+</div>
+
+- 首次 Onboarding、共学双轨和环境答疑。[Bittensor 社区与助教补记](field-notes/bittensor-federation-china.md#community-onboarding)
+- 七个项目、回调证据和评委反馈。[Reactive Demo Day](field-notes/reactive-network.md#demo-day)
+- Agent 规格审查、预算管理、链上游戏与 Gas 开销。[Monad 路演案例](field-notes/monad-hackathon.md#project-demos)
+- 把岗位兴趣做成能展示的作品。[校园入行与实习](handbook/internship.md#campus-career)
+- 合约、前端和后端的练习路线。[按岗位准备面试](handbook/interview.md#practice-map)
+- 长文新增可折叠的手机目录，复制链接时会保留当前章节。
+</div>
+
+## 历史版本
+
+<div class="w3-release" markdown>
+<div class="w3-release__head">
+  <span class="w3-release__icon" aria-hidden="true"><img src="../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
   <div class="w3-release__name"><b>版本 3.4</b><span>11 月共学与实操补记</span></div>
   <span class="w3-release__ver">v3.4.3</span>
   <span class="w3-release__date">2026-11-29</span>
@@ -31,8 +49,6 @@ description: Web3 Learning Wiki 的版本发布记录：每次更新了什么内
 - **补全现场笔记**：[AI 开发与数据资产](field-notes/ethshenzhen-2026/day2-afternoon.md)增加上下文、贡献追溯与效果核验；[项目展示](field-notes/ethshenzhen-2026/day1-demos.md)补上三组相关路演记录。
 - **入口同步**：首页、六站目录、知识库和英文索引都能找到新笔记。发现漏记或解释不准确，欢迎一起改。
 </div>
-
-## 历史版本
 
 <div class="w3-release" markdown>
 <div class="w3-release__head">

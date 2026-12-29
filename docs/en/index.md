@@ -15,7 +15,7 @@ hide:
       <p class="lp-hero__now"><span>Planning</span>A winter-break study visit to Hong Kong · Consensus Hong Kong 2027</p>
       <div class="lp-hero__actions">
         <a class="lp-btn" href="start/">Start reading</a>
-        <a class="lp-link" href="changelog/">What changed in v3.4</a>
+        <a class="lp-link" href="changelog/">What changed in v3.4.4</a>
       </div>
     </div>
     <figure class="lp-postcard">
@@ -32,18 +32,17 @@ hide:
 <section class="lp-section" aria-labelledby="lp-latest">
   <div class="lp-wrap lp-round">
     <header class="lp-round__head">
-      <p class="lp-round__no w3-num">NOV</p>
-      <h2 class="lp-h2" id="lp-latest">What I have been learning</h2>
-      <p class="lp-round__when"><span class="w3-num">Updated 11.29</span>　Bittensor × Reactive　·　study notes and wrap-up</p>
-      <p class="lp-lede">Bittensor now includes a 14-day wrap-up, local endpoint checks, code fixes and Docker troubleshooting, with outstanding validation listed. Reactive environment checks, a use-case card and fee queries are done; deployment comes next. New Chinese notes collect the concepts, setup problems and actual progress, alongside additions to the ETHShenzhen sessions.</p>
-      <p class="lp-links"><a class="lp-link" href="field-notes/">All events and study camps</a></p>
+      <h2 class="lp-h2" id="lp-latest">Five newly updated pages</h2>
+      <p class="lp-round__when"><span class="w3-num">2026-12-29</span> · v3.4.4</p>
+      <p class="lp-lede">Catch up on the Bittensor community, Reactive and Monad demos, and practice for internships and interviews.</p>
+      <p class="lp-links"><a class="lp-link" href="changelog/">Release notes</a></p>
     </header>
     <ol class="lp-reports">
-      <li><a href="../field-notes/bittensor-federation-china/"><span class="lp-reports__k w3-num">R07 · 11.28</span><span class="lp-reports__t">Federation Connect Shenzhen</span><span class="lp-reports__d">Community launch, Axonry weight editing, OpenRoboto and feedback for AI agents.</span></a></li>
-      <li><a href="../field-notes/reactive-network/"><span class="lp-reports__k w3-num">R06 · REACTIVE</span><span class="lp-reports__t">From on-chain events to callbacks</span><span class="lp-reports__d">Omni APIs, balances and debt, a use-case card and measured Lasna fee parameters</span></a></li>
-      <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-reports__k w3-num">R05 · BITTENSOR</span><span class="lp-reports__t">From subnet rules to a local miner</span><span class="lp-reports__d">Miners, validators, TAO and alpha, plus Windows, WSL and Docker setup notes</span></a></li>
-      <li><a href="field-notes/ethshenzhen-2026/day2-afternoon/"><span class="lp-reports__k w3-num">R04 · UPDATED</span><span class="lp-reports__t">More on AI development and data assets</span><span class="lp-reports__d">Context priorities, data contributions and measuring the real cost of AI workflows</span></a></li>
-      <li><a href="field-notes/ethshenzhen-2026/day1-demos/"><span class="lp-reports__k w3-num">R04 · DEMOS</span><span class="lp-reports__t">Three related project presentations</span><span class="lp-reports__d">Agent task checks, spending limits and verifiable execution receipts</span></a></li>
+      <li><a href="../field-notes/bittensor-federation-china/#community-onboarding"><span class="lp-reports__t">Bittensor community and mentoring</span><span class="lp-reports__d">First onboarding call, two study tracks and setup support</span></a></li>
+      <li><a href="../field-notes/reactive-network/#demo-day"><span class="lp-reports__t">Reactive Demo Day</span><span class="lp-reports__d">Seven demos, callback evidence and judge feedback</span></a></li>
+      <li><a href="../field-notes/monad-hackathon/#project-demos"><span class="lp-reports__t">Monad project demos</span><span class="lp-reports__d">Agent spec review, budgets, on-chain games and gas costs</span></a></li>
+      <li><a href="../handbook/internship/#campus-career"><span class="lp-reports__t">Campus pathways and internships</span><span class="lp-reports__d">Turn career exploration into a portfolio sample</span></a></li>
+      <li><a href="../handbook/interview/#practice-map"><span class="lp-reports__t">Interview practice by role</span><span class="lp-reports__d">Practice for contract, frontend and backend roles</span></a></li>
     </ol>
   </div>
 </section>
