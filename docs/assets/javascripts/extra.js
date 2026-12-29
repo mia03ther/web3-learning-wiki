@@ -113,6 +113,60 @@
     });
   }
 
+  function initReadingTools() {
+    var article = $("article.md-content__inner");
+    if (!article || article.dataset.w3ReadingReady) return;
+    var headings = $$("h2[id], h3[id]", article);
+    var title = $("h1", article);
+    if (!title || !headings.length) return;
+    article.dataset.w3ReadingReady = "1";
+    var english = document.documentElement.lang.indexOf("en") === 0;
+    var tools = document.createElement("div");
+    tools.className = "w3-reading-tools";
+    title.after(tools);
+
+    if (headings.length > 2) {
+      var contents = document.createElement("details");
+      var summary = document.createElement("summary");
+      summary.textContent = english ? "On this page" : "文章目录";
+      var list = document.createElement("ul");
+      headings.forEach(function (heading) {
+        var link = document.createElement("a");
+        link.href = "#" + encodeURIComponent(heading.id);
+        link.textContent = heading.textContent.replace(/¶\s*$/, "").trim();
+        var item = document.createElement("li");
+        if (heading.tagName === "H3") item.className = "w3-reading-subheading";
+        item.append(link);
+        list.append(item);
+        link.addEventListener("click", function () {
+          contents.open = false;
+          heading.setAttribute("tabindex", "-1");
+          heading.focus({ preventScroll: true });
+        });
+      });
+      contents.append(summary, list);
+      tools.append(contents);
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      var copy = document.createElement("button");
+      copy.type = "button";
+      copy.textContent = english ? "Copy link" : "复制链接";
+      var status = document.createElement("span");
+      status.setAttribute("role", "status");
+      copy.addEventListener("click", function () {
+        var url = new URL(location.href);
+        url.search = "";
+        navigator.clipboard.writeText(url.href).then(function () {
+          status.textContent = english ? "Copied" : "已复制";
+        }).catch(function () {
+          status.textContent = english ? "Copy failed" : "复制失败";
+        });
+      });
+      tools.append(copy, status);
+    }
+  }
+
   // ---------------------------------------------------------- skill tree
   var SKILL_KEY = "w3-skilltree";
   function initSkillTree() {
@@ -416,6 +470,7 @@
     initProgress();
     initExternalLinks();
     initDocNavigation();
+    initReadingTools();
     initSkillTree();
     initCheckin();
     initTaskLists();

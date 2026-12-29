@@ -686,3 +686,45 @@ body[data-md-color-scheme="slate"]:not(:has(#lp)) {
     display: none;
   }
 }
+
+.md-typeset .w3-reading-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .45rem .7rem;
+  margin: -.35rem 0 1.15rem;
+  font-size: .68rem;
+  color: var(--w3-muted);
+}
+
+.w3-reading-tools details {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.w3-reading-tools summary,
+.w3-reading-tools button {
+  color: var(--md-typeset-a-color);
+  cursor: pointer;
+  padding: .3em .15em;
+}
+
+.w3-reading-tools button:hover {
+  text-decoration: underline;
+}
+
+.w3-reading-tools .w3-reading-subheading {
+  margin-inline-start: 1.4em;
+}
+
+@media screen and (min-width: 76.25em) {
+  .w3-reading-tools details {
+    display: none;
+  }
+}
+
+@media print {
+  .md-typeset .w3-reading-tools {
+    display: none;
+  }
+}
