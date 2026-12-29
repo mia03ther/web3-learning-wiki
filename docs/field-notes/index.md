@@ -25,7 +25,7 @@ description: 行业活动与线上共学的「嚼碎版」笔记：Bittensor、R
   </div>
 
   <div class="w3-timeline__group" id="r06">
-    <div class="w3-timeline__date"><b class="w3-round w3-num">R06</b>11.16–29<small>Reactive · 线上共学中</small></div>
+    <div class="w3-timeline__date"><b class="w3-round w3-num">R06</b>11.16–29<small>Reactive · 线上共学</small></div>
     <div class="w3-timeline__items">
       <a class="w3-note" href="reactive-network/">
         <div class="w3-note__meta"><span class="w3-chip w3-chip--accent">11.17 更新</span><span>跨链自动化 · 实践</span></div>

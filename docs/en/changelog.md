@@ -15,11 +15,12 @@ The group-chat announcement is taken from here. The notes themselves are in Chin
 <div class="w3-release w3-release--latest" markdown>
 <div class="w3-release__head">
   <span class="w3-release__icon" aria-hidden="true"><img src="../../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
-  <div class="w3-release__name"><b>Version 3.4.4</b><span>Event notes and career practice</span></div>
-  <span class="w3-release__ver">v3.4.4</span>
+  <div class="w3-release__name"><b>Version 3.4.5</b><span>Reading tools and December homepage</span></div>
+  <span class="w3-release__ver">v3.4.5</span>
   <span class="w3-release__date">2026-12-29</span>
 </div>
 
+- Articles show an estimated reading time. The mobile contents marks the section in view and stays within reach while reading.
 - First onboarding call, two study tracks and setup support. [Bittensor community and mentoring](../field-notes/bittensor-federation-china.md#community-onboarding)
 - Seven demos, callback evidence and judge feedback. [Reactive Demo Day](../field-notes/reactive-network.md#demo-day)
 - Agent spec review, budgets, on-chain games and gas costs. [Monad project demos](../field-notes/monad-hackathon.md#project-demos)

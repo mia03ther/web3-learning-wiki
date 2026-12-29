@@ -15,7 +15,7 @@ hide:
       <p class="lp-hero__now"><span>Planning</span>A winter-break study visit to Hong Kong · Consensus Hong Kong 2027</p>
       <div class="lp-hero__actions">
         <a class="lp-btn" href="start/">Start reading</a>
-        <a class="lp-link" href="changelog/">What changed in v3.4.4</a>
+        <a class="lp-link" href="changelog/">What changed in v3.4.5</a>
       </div>
     </div>
     <figure class="lp-postcard">
@@ -32,8 +32,8 @@ hide:
 <section class="lp-section" aria-labelledby="lp-latest">
   <div class="lp-wrap lp-round">
     <header class="lp-round__head">
-      <h2 class="lp-h2" id="lp-latest">Five newly updated pages</h2>
-      <p class="lp-round__when"><span class="w3-num">2026-12-29</span> · v3.4.4</p>
+      <h2 class="lp-h2" id="lp-latest">December updates</h2>
+      <p class="lp-round__when"><span class="w3-num">2026-12-29</span> · v3.4.5</p>
       <p class="lp-lede">Catch up on the Bittensor community, Reactive and Monad demos, and practice for internships and interviews.</p>
       <p class="lp-links"><a class="lp-link" href="changelog/">Release notes</a></p>
     </header>
@@ -50,12 +50,12 @@ hide:
 <section class="lp-section lp-section--alt" aria-labelledby="lp-season">
   <div class="lp-wrap">
     <header class="lp-head">
-      <h2 class="lp-h2" id="lp-season">2026 season</h2>
+      <h2 class="lp-h2" id="lp-season">2026 event archive</h2>
       <p class="lp-lede">Events and online study camps, collected as rounds. Notes grow as I learn.</p>
     </header>
     <ol class="lp-calendar">
       <li><a href="../field-notes/bittensor-federation-china/"><span class="lp-calendar__r w3-num">R07</span><span class="lp-calendar__name">Federation Connect Shenzhen</span><span class="lp-calendar__type">Shenzhen · meetup</span><span class="lp-calendar__date w3-num">11.28</span><span class="lp-calendar__n">1 note</span></a></li>
-      <li><a href="../field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">Online · in progress</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 note</span></a></li>
+      <li><a href="../field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">Online study camp</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor Study Camp #2</span><span class="lp-calendar__type">Online · completed</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 note</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">Conference · hackathon</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 notes</span></a></li>
       <li><a href="field-notes/rustchinaconf-2026/"><span class="lp-calendar__r w3-num">R03</span><span class="lp-calendar__name">RustChinaConf 2026</span><span class="lp-calendar__type">Conference · volunteer</span><span class="lp-calendar__date w3-num">10.15 – 17</span><span class="lp-calendar__n">1 note</span></a></li>

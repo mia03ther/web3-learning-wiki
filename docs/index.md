@@ -15,7 +15,7 @@ hide:
       <p class="lp-hero__now"><span>最近在筹划</span>寒假的香港访学活动 · Consensus Hong Kong 2027</p>
       <div class="lp-hero__actions">
         <a class="lp-btn" href="start/">从入门到入土喵</a>
-        <a class="lp-link" href="changelog/">v3.4.4 更新了什么？？</a>
+        <a class="lp-link" href="changelog/">v3.4.5 更新了什么？？</a>
       </div>
     </div>
     <figure class="lp-postcard">
@@ -32,8 +32,8 @@ hide:
 <section class="lp-section" aria-labelledby="lp-latest">
   <div class="lp-wrap lp-round">
     <header class="lp-round__head">
-      <h2 class="lp-h2" id="lp-latest">这次补了五页</h2>
-      <p class="lp-round__when"><span class="w3-num">2026-12-29</span> · v3.4.4</p>
+      <h2 class="lp-h2" id="lp-latest">12 月更新</h2>
+      <p class="lp-round__when"><span class="w3-num">2026-12-29</span> · v3.4.5</p>
       <p class="lp-lede">把本地资料整理进了现场笔记和成长手册。点下面的条目，可以直接跳到新增段落。</p>
       <p class="lp-links"><a class="lp-link" href="changelog/">查看更新日志</a></p>
     </header>
@@ -50,12 +50,12 @@ hide:
 <section class="lp-section lp-section--alt" aria-labelledby="lp-season">
   <div class="lp-wrap">
     <header class="lp-head">
-      <h2 class="lp-h2" id="lp-season">2026 赛季</h2>
+      <h2 class="lp-h2" id="lp-season">2026 活动回顾</h2>
       <p class="lp-lede">线下活动和线上共学都记成一站，边学边补。</p>
     </header>
     <ol class="lp-calendar">
       <li><a href="field-notes/bittensor-federation-china/"><span class="lp-calendar__r w3-num">R07</span><span class="lp-calendar__name">Bittensor 中文社区深圳见面会</span><span class="lp-calendar__type">深圳 · 见面会</span><span class="lp-calendar__date w3-num">11.28</span><span class="lp-calendar__n">1 篇</span></a></li>
-      <li><a href="field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">线上共学 · 进行中</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 篇</span></a></li>
+      <li><a href="field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">线上共学</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor 第二期共学营</span><span class="lp-calendar__type">线上共学 · 已结营</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 篇</span></a></li>
       <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">大会 · 黑客松</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 篇</span></a></li>
       <li><a href="field-notes/rustchinaconf-2026/"><span class="lp-calendar__r w3-num">R03</span><span class="lp-calendar__name">RustChinaConf 2026</span><span class="lp-calendar__type">大会 · 志愿者</span><span class="lp-calendar__date w3-num">10.15 – 17</span><span class="lp-calendar__n">1 篇</span></a></li>

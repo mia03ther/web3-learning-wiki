@@ -123,6 +123,17 @@
     var english = document.documentElement.lang.indexOf("en") === 0;
     var tools = document.createElement("div");
     tools.className = "w3-reading-tools";
+    var prose = article.cloneNode(true);
+    $$("pre, .headerlink, .giscus, .md-content__button, script, style", prose).forEach(function (node) {
+      node.remove();
+    });
+    var text = prose.textContent;
+    var han = (text.match(/\p{Script=Han}/gu) || []).length;
+    var words = (text.replace(/\p{Script=Han}/gu, " ").match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g) || []).length;
+    var minutes = Math.max(1, Math.ceil(han / 450 + words / 220));
+    var estimate = document.createElement("span");
+    estimate.textContent = english ? minutes + " min read" : "约 " + minutes + " 分钟阅读";
+    tools.append(estimate);
     title.after(tools);
 
     if (headings.length > 2) {
@@ -145,7 +156,37 @@
         });
       });
       contents.append(summary, list);
-      tools.append(contents);
+      article.insertBefore(contents, tools);
+      contents.className = "w3-mobile-contents";
+
+      var links = $$("a", list);
+      var active = -1;
+      var frame = 0;
+      function updateContents() {
+        frame = 0;
+        if (!contents.getClientRects().length) return;
+        var next = -1;
+        var threshold = Math.max(120, innerHeight * 0.25);
+        for (var i = 0; i < headings.length; i++) {
+          if (headings[i].getBoundingClientRect().top > threshold) break;
+          next = i;
+        }
+        if (next === active) return;
+        if (active >= 0) links[active].removeAttribute("aria-current");
+        active = next;
+        if (active >= 0) links[active].setAttribute("aria-current", "location");
+      }
+      function scheduleContents() {
+        if (!article.isConnected) {
+          window.removeEventListener("scroll", scheduleContents);
+          window.removeEventListener("resize", scheduleContents);
+          return;
+        }
+        if (!frame) frame = requestAnimationFrame(updateContents);
+      }
+      window.addEventListener("scroll", scheduleContents, { passive: true });
+      window.addEventListener("resize", scheduleContents);
+      updateContents();
     }
 
     if (navigator.clipboard && navigator.clipboard.writeText) {

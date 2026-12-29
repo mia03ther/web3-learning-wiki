@@ -15,11 +15,12 @@ description: Web3 Learning Wiki 的版本发布记录：每次更新了什么内
 <div class="w3-release w3-release--latest" markdown>
 <div class="w3-release__head">
   <span class="w3-release__icon" aria-hidden="true"><img src="../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
-  <div class="w3-release__name"><b>版本 3.4.4</b><span>活动补记与求职练习</span></div>
-  <span class="w3-release__ver">v3.4.4</span>
+  <div class="w3-release__name"><b>版本 3.4.5</b><span>12 月首页与长文阅读</span></div>
+  <span class="w3-release__ver">v3.4.5</span>
   <span class="w3-release__date">2026-12-29</span>
 </div>
 
+- 阅读页显示预计阅读时间，手机目录会跟随当前章节，滚动时也能打开。
 - 首次 Onboarding、共学双轨和环境答疑。[Bittensor 社区与助教补记](field-notes/bittensor-federation-china.md#community-onboarding)
 - 七个项目、回调证据和评委反馈。[Reactive Demo Day](field-notes/reactive-network.md#demo-day)
 - Agent 规格审查、预算管理、链上游戏与 Gas 开销。[Monad 路演案例](field-notes/monad-hackathon.md#project-demos)

@@ -25,7 +25,7 @@ Notes from events I went to, written up for friends in a group chat. Online stud
   </div>
 
   <div class="w3-timeline__group" id="r06">
-    <div class="w3-timeline__date"><b class="w3-round w3-num">R06</b>11.16–29<small>Reactive · online, in progress</small></div>
+    <div class="w3-timeline__date"><b class="w3-round w3-num">R06</b>11.16–29<small>Reactive · online study camp</small></div>
     <div class="w3-timeline__items">
       <a class="w3-note" href="../../field-notes/reactive-network/">
         <div class="w3-note__meta"><span class="w3-chip w3-chip--accent">Nov 17 update</span><span>In Chinese · automation</span></div>
