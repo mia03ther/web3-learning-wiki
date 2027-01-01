@@ -1,0 +1,1125 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="MIA_Ether's Web3 × AI notebook. Field notes from events, a topic-based knowledge base and growth guides, written for a group chat of friends who are learning too.">
+      
+      
+        <meta name="author" content="MIA_Ether">
+      
+      
+        <link rel="canonical" href="https://mia03ther.github.io/web3-learning-wiki/en/">
+      
+      
+      
+        <link rel="next" href="start/">
+      
+      
+        
+          <link rel="alternate" href="/web3-learning-wiki/" hreflang="zh">
+        
+          <link rel="alternate" href="/web3-learning-wiki/en/" hreflang="en">
+        
+      
+      
+      <link rel="icon" href="../assets/avatar/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Web3 Learning Wiki - Web3 Learning Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+  
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  <style>:root{--md-admonition-icon--note:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1%207.775V2.75C1%201.784%201.784%201%202.75%201h5.025c.464%200%20.91.184%201.238.513l6.25%206.25a1.75%201.75%200%200%201%200%202.474l-5.026%205.026a1.75%201.75%200%200%201-2.474%200l-6.25-6.25A1.75%201.75%200%200%201%201%207.775m1.5%200c0%20.066.026.13.073.177l6.25%206.25a.25.25%200%200%200%20.354%200l5.025-5.025a.25.25%200%200%200%200-.354l-6.25-6.25a.25.25%200%200%200-.177-.073H2.75a.25.25%200%200%200-.25.25ZM6%205a1%201%200%201%201%200%202%201%201%200%200%201%200-2%22/%3E%3C/svg%3E');--md-admonition-icon--abstract:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2.5%201.75v11.5c0%20.138.112.25.25.25h3.17a.75.75%200%200%201%200%201.5H2.75A1.75%201.75%200%200%201%201%2013.25V1.75C1%20.784%201.784%200%202.75%200h8.5C12.216%200%2013%20.784%2013%201.75v7.736a.75.75%200%200%201-1.5%200V1.75a.25.25%200%200%200-.25-.25h-8.5a.25.25%200%200%200-.25.25m13.274%209.537zl-4.557%204.45a.75.75%200%200%201-1.055-.008l-1.943-1.95a.75.75%200%200%201%201.062-1.058l1.419%201.425%204.026-3.932a.75.75%200%201%201%201.048%201.074M4.75%204h4.5a.75.75%200%200%201%200%201.5h-4.5a.75.75%200%200%201%200-1.5M4%207.75A.75.75%200%200%201%204.75%207h2a.75.75%200%200%201%200%201.5h-2A.75.75%200%200%201%204%207.75%22/%3E%3C/svg%3E');--md-admonition-icon--info:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M0%208a8%208%200%201%201%2016%200A8%208%200%200%201%200%208m8-6.5a6.5%206.5%200%201%200%200%2013%206.5%206.5%200%200%200%200-13M6.5%207.75A.75.75%200%200%201%207.25%207h1a.75.75%200%200%201%20.75.75v2.75h.25a.75.75%200%200%201%200%201.5h-2a.75.75%200%200%201%200-1.5h.25v-2h-.25a.75.75%200%200%201-.75-.75M8%206a1%201%200%201%201%200-2%201%201%200%200%201%200%202%22/%3E%3C/svg%3E');--md-admonition-icon--tip:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M8%201.5c-2.363%200-4%201.69-4%203.75%200%20.984.424%201.625.984%202.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621%201.49a.75.75%200%200%201-1.484.211c-.04-.282-.163-.547-.37-.847a9%209%200%200%200-.542-.68q-.126-.149-.268-.32C3.201%207.75%202.5%206.766%202.5%205.25%202.5%202.31%204.863%200%208%200s5.5%202.31%205.5%205.25c0%201.516-.701%202.5-1.328%203.259q-.142.172-.268.319c-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751%200%200%201-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848q.113-.133.213-.253c.561-.679.985-1.32.985-2.304%200-2.06-1.637-3.75-4-3.75M5.75%2012h4.5a.75.75%200%200%201%200%201.5h-4.5a.75.75%200%200%201%200-1.5M6%2015.25a.75.75%200%200%201%20.75-.75h2.5a.75.75%200%200%201%200%201.5h-2.5a.75.75%200%200%201-.75-.75%22/%3E%3C/svg%3E');--md-admonition-icon--success:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M0%208a8%208%200%201%201%2016%200A8%208%200%200%201%200%208m1.5%200a6.5%206.5%200%201%200%2013%200%206.5%206.5%200%200%200-13%200m10.28-1.72-4.5%204.5a.75.75%200%200%201-1.06%200l-2-2a.75.75%200%200%201%20.018-1.042.75.75%200%200%201%201.042-.018l1.47%201.47%203.97-3.97a.75.75%200%200%201%201.042.018.75.75%200%200%201%20.018%201.042%22/%3E%3C/svg%3E');--md-admonition-icon--question:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M0%208a8%208%200%201%201%2016%200A8%208%200%200%201%200%208m8-6.5a6.5%206.5%200%201%200%200%2013%206.5%206.5%200%200%200%200-13M6.92%206.085h.001a.749.749%200%201%201-1.342-.67c.169-.339.436-.701.849-.977C6.845%204.16%207.369%204%208%204a2.76%202.76%200%200%201%201.637.525c.503.377.863.965.863%201.725%200%20.448-.115.83-.329%201.15-.205.307-.47.513-.692.662-.109.072-.22.138-.313.195l-.006.004a6%206%200%200%200-.26.16%201%201%200%200%200-.276.245.75.75%200%200%201-1.248-.832c.184-.264.42-.489.692-.661q.154-.1.313-.195l.007-.004c.1-.061.182-.11.258-.161a1%201%200%200%200%20.277-.245C8.96%206.514%209%206.427%209%206.25a.61.61%200%200%200-.262-.525A1.27%201.27%200%200%200%208%205.5c-.369%200-.595.09-.74.187a1%201%200%200%200-.34.398M9%2011a1%201%200%201%201-2%200%201%201%200%200%201%202%200%22/%3E%3C/svg%3E');--md-admonition-icon--warning:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M6.457%201.047c.659-1.234%202.427-1.234%203.086%200l6.082%2011.378A1.75%201.75%200%200%201%2014.082%2015H1.918a1.75%201.75%200%200%201-1.543-2.575Zm1.763.707a.25.25%200%200%200-.44%200L1.698%2013.132a.25.25%200%200%200%20.22.368h12.164a.25.25%200%200%200%20.22-.368Zm.53%203.996v2.5a.75.75%200%200%201-1.5%200v-2.5a.75.75%200%200%201%201.5%200M9%2011a1%201%200%201%201-2%200%201%201%200%200%201%202%200%22/%3E%3C/svg%3E');--md-admonition-icon--failure:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2.344%202.343za8%208%200%200%201%2011.314%2011.314A8.002%208.002%200%200%201%20.234%2010.089a8%208%200%200%201%202.11-7.746m1.06%2010.253a6.5%206.5%200%201%200%209.108-9.275%206.5%206.5%200%200%200-9.108%209.275M6.03%204.97%208%206.94l1.97-1.97a.749.749%200%200%201%201.275.326.75.75%200%200%201-.215.734L9.06%208l1.97%201.97a.749.749%200%200%201-.326%201.275.75.75%200%200%201-.734-.215L8%209.06l-1.97%201.97a.749.749%200%200%201-1.275-.326.75.75%200%200%201%20.215-.734L6.94%208%204.97%206.03a.75.75%200%200%201%20.018-1.042.75.75%200%200%201%201.042-.018%22/%3E%3C/svg%3E');--md-admonition-icon--danger:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M9.504.43a1.516%201.516%200%200%201%202.437%201.713L10.415%205.5h2.123c1.57%200%202.346%201.909%201.22%203.004l-7.34%207.142a1.25%201.25%200%200%201-.871.354h-.302a1.25%201.25%200%200%201-1.157-1.723L5.633%2010.5H3.462c-1.57%200-2.346-1.909-1.22-3.004zm1.047%201.074L3.286%208.571A.25.25%200%200%200%203.462%209H6.75a.75.75%200%200%201%20.694%201.034l-1.713%204.188%206.982-6.793A.25.25%200%200%200%2012.538%207H9.25a.75.75%200%200%201-.683-1.06l2.008-4.418.003-.006-.004-.009-.006-.006-.008-.001q-.005%200-.009.004%22/%3E%3C/svg%3E');--md-admonition-icon--bug:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M4.72.22a.75.75%200%200%201%201.06%200l1%20.999a3.5%203.5%200%200%201%202.441%200l.999-1a.748.748%200%200%201%201.265.332.75.75%200%200%201-.205.729l-.775.776c.616.63.995%201.493.995%202.444v.327q0%20.15-.025.292c.408.14.764.392%201.029.722l1.968-.787a.75.75%200%200%201%20.556%201.392L13%207.258V9h2.25a.75.75%200%200%201%200%201.5H13v.5q-.002.615-.141%201.186l2.17.868a.75.75%200%200%201-.557%201.392l-2.184-.873A5%205%200%200%201%208%2016a5%205%200%200%201-4.288-2.427l-2.183.873a.75.75%200%200%201-.558-1.392l2.17-.868A5%205%200%200%201%203%2011v-.5H.75a.75.75%200%200%201%200-1.5H3V7.258L.971%206.446a.75.75%200%200%201%20.558-1.392l1.967.787c.265-.33.62-.583%201.03-.722a1.7%201.7%200%200%201-.026-.292V4.5c0-.951.38-1.814.995-2.444L4.72%201.28a.75.75%200%200%201%200-1.06m.53%206.28a.75.75%200%200%200-.75.75V11a3.5%203.5%200%201%200%207%200V7.25a.75.75%200%200%200-.75-.75ZM6.173%205h3.654A.17.17%200%200%200%2010%204.827V4.5a2%202%200%201%200-4%200v.327c0%20.096.077.173.173.173%22/%3E%3C/svg%3E');--md-admonition-icon--example:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5%205.782V2.5h-.25a.75.75%200%200%201%200-1.5h6.5a.75.75%200%200%201%200%201.5H11v3.282l3.666%205.76C15.619%2013.04%2014.543%2015%2012.767%2015H3.233c-1.776%200-2.852-1.96-1.899-3.458Zm-2.4%206.565a.75.75%200%200%200%20.633%201.153h9.534a.75.75%200%200%200%20.633-1.153L12.225%2010.5h-8.45ZM9.5%202.5h-3V6c0%20.143-.04.283-.117.403L4.73%209h6.54L9.617%206.403A.75.75%200%200%201%209.5%206Z%22/%3E%3C/svg%3E');--md-admonition-icon--quote:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.75%202.5h10.5a.75.75%200%200%201%200%201.5H1.75a.75.75%200%200%201%200-1.5m4%205h8.5a.75.75%200%200%201%200%201.5h-8.5a.75.75%200%200%201%200-1.5m0%205h8.5a.75.75%200%200%201%200%201.5h-8.5a.75.75%200%200%201%200-1.5M2.5%207.75v6a.75.75%200%200%201-1.5%200v-6a.75.75%200%200%201%201.5%200%22/%3E%3C/svg%3E');}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/extra.css?v=b38e50f9805e">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/reading.css?v=bdbce6ebf2db">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/plush.css?v=a063a17ea9c6">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  
+
+  
+  
+  
+  
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Web3 Learning Wiki" />
+  <meta property="og:title" content="Web3 Learning Wiki" />
+  <meta property="og:description" content="MIA_Ether's Web3 × AI notebook. Field notes from events, a topic-based knowledge base and growth guides, written for a group chat of friends who are learning too." />
+  <meta property="og:url" content="https://mia03ther.github.io/web3-learning-wiki/en/" />
+  <meta property="og:image" content="https://mia03ther.github.io/web3-learning-wiki/assets/og-image.svg" />
+  <meta property="og:locale" content="zh_CN" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Web3 Learning Wiki" />
+  <meta name="twitter:description" content="MIA_Ether's Web3 × AI notebook. Field notes from events, a topic-based knowledge base and growth guides, written for a group chat of friends who are learning too." />
+  <meta name="twitter:image" content="https://mia03ther.github.io/web3-learning-wiki/assets/og-image.svg" />
+  <meta name="twitter:site" content="@MIA03ther" />
+  <meta name="twitter:creator" content="@MIA03ther" />
+
+  <link rel="canonical" href="https://mia03ther.github.io/web3-learning-wiki/en/" />
+  <meta name="author" content="MIA_Ether" />
+  <link rel="apple-touch-icon" href="../assets/avatar/apple-touch-icon.png" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+
+  <style id="lp-layout">/* The illustrated cover. Only loaded by landing.html.
+   Paper, graphite and red ink, with the same text faces as the reading pages. */
+body[data-md-color-scheme] {
+  --w3-bg: #fffcf7;
+  --w3-text: #372827;
+  --w3-muted: #746561;
+  --w3-line: #e9dfd7;
+  --w3-red: #b33641;
+  --w3-link: var(--w3-red);
+  --w3-surface: #fff5e8;
+  --w3-surface-2: #f7e7df;
+  --lp-cover: #fff6e9;
+  --lp-grid: #ad755019;
+  --lp-paper: #fff7e5;
+  --lp-tape: #efa6a0aa;
+  --lp-gutter: clamp(1.1rem,5vw,3.6rem);
+  --lp-bar: 3.7rem;
+  background: var(--w3-bg);
+  color: var(--w3-text);
+}
+body[data-md-color-scheme="slate"] {
+  --w3-bg: #241f22;
+  --w3-text: var(--book-ink);
+  --w3-muted: var(--book-muted);
+  --w3-line: var(--book-paper-edge);
+  --w3-red: var(--book-red);
+  --w3-surface: #35292b;
+  --w3-surface-2: #50353c;
+  --lp-cover: #302628;
+  --lp-grid: #ecb8a413;
+  --lp-paper: #352b2b;
+  --lp-tape: #bd717c99;
+}
+.md-main, .lp [hidden], .lp-nav [hidden] { display: none !important; }
+.lp :where(h1,h2,h3,p,ol,ul,figure), .lp-nav :where(ul) { margin: 0; padding: 0; list-style: none; }
+.lp, .lp-nav { font: .8rem/1.65 var(--w3-font); }
+.lp a, .lp-nav__brand, .lp-nav__links a, .lp-menu a, .lp-tools > a { color: inherit; text-decoration: none; }
+.lp button, .lp-nav button { cursor: pointer; }
+.lp-wrap { width: min(100% - 2 * var(--lp-gutter), 56rem); margin-inline: auto; }
+.lp-icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lp :is(a,button), .lp-nav :is(a,button,label) {
+  transition: color .18s, background-color .18s, transform .25s var(--w3-ease);
+}
+.lp :is(a,button):focus-visible, .lp-nav :is(a,button):focus-visible {
+  outline: 2px solid var(--w3-red);
+  outline-offset: 3px;
+}
+
+/* Navigation and Material's search dialog */
+.md-header.lp-nav {
+  position: sticky;
+  color: var(--w3-text);
+  box-shadow: none;
+  top: 0;
+  z-index: 40;
+  background: var(--w3-bg);
+  border-bottom: 1px solid var(--w3-line);
+}
+.lp-nav__bar, .lp-nav__brand, .lp-nav__links, .lp-tools {
+  display: flex;
+  align-items: center;
+}
+.lp-nav__bar { height: var(--lp-bar); justify-content: space-between; }
+.lp-nav__brand {
+  gap: .55rem;
+  font: bold 1rem/1.2 Georgia, serif;
+  letter-spacing: -.04em;
+  white-space: nowrap;
+}
+.lp-nav__brand img { width: 2.05rem; height: 2.05rem; box-shadow: 0 0 0 1px var(--w3-line); }
+.lp-nav__links { gap: clamp(.9rem,2.3vw,1.85rem); font-size: .75rem; font-weight: 500; }
+.lp-nav__links a { padding: .6rem 0; }
+.lp-nav :is(.lp-nav__links a,.lp-menu a,.lp-tools > a,.lp-tools > button,.md-header__option label):hover {
+  color: var(--w3-red);
+}
+.lp-tools { gap: .12rem; margin-right: -.45rem; }
+.lp-tools > :is(.lp-gh,.lp-lang,[data-w3-search]), .lp-tools .md-header__option label, .lp-nav__toggle {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2.2rem;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  font-size: .86rem;
+}
+.lp-tools .md-header__option { display: flex; }
+.lp-tools .md-icon svg { height: 1.05rem; width: 1.05rem; }
+.lp-tools .lp-lang { font: 600 .69rem var(--w3-font); }
+.lp-nav .md-search__input:focus-visible { outline: none; box-shadow: inset 0 -2px var(--w3-red); }
+.lp-nav .md-header__option:focus-within { outline: 2px solid var(--w3-red); border-radius: .5rem; }
+@media screen and (min-width: 60em) {
+  .lp-nav .lp-tools .md-search, [data-md-toggle="search"]:checked ~ .lp-nav .md-search { position: absolute; width: 0; height: 0; padding: 0; }
+  .lp-tools .md-search__inner {
+    position: fixed;
+    inset: min(12vh,5rem) auto auto 50%;
+    z-index: 3;
+    transform: translateX(-50%);
+    width: min(80vw, 34rem);
+    visibility: hidden;
+    transition: none;
+  }
+  [data-md-toggle="search"]:checked ~ .lp-nav .md-search__inner { visibility: visible; width: min(80vw,34rem); }
+  .lp-tools .md-search__output { top: 2.5rem; }
+  [data-md-toggle="search"]:checked ~ .lp-nav .lp-tools .md-header__option { max-width: none; opacity: 1; }
+  [data-md-toggle="search"]:checked ~ .lp-nav .md-search__form { border-radius: .6rem .6rem 0 0; }
+  [data-md-toggle="search"]:checked ~ .lp-nav .md-search__output { border-radius: 0 0 .6rem .6rem; }
+  .lp-tools .md-search__form { width: 100%; height: 2.4rem; background: var(--w3-bg); }
+  .lp-tools .md-search__input { height: 100%; font-size: .82rem; }
+  .lp-tools .md-search__icon[for="__search"] { top: .65rem; }
+  .lp-tools .md-search__scrollwrap { max-height: 70vh; }
+}
+.lp-nav__toggle { display: none; position: relative; }
+.lp-nav__toggle span {
+  position: absolute;
+  width: 1rem;
+  height: 2px;
+  background: currentColor;
+  transition: transform .25s;
+  transform: translateY(-.17rem);
+}
+.lp-nav__toggle span + span { transform: translateY(.17rem); }
+.lp-nav__toggle[aria-expanded="true"] span { transform: rotate(45deg); }
+.lp-nav__toggle[aria-expanded="true"] span + span { transform: rotate(-45deg); }
+.lp-menu {
+  position: fixed;
+  inset: var(--lp-bar) 0 0;
+  padding: .8rem var(--lp-gutter);
+  overflow: auto;
+  background: var(--w3-bg);
+}
+.lp-menu a { display: block; padding: .75rem 0; font-size: .95rem; border-bottom: 1px dashed var(--w3-line); }
+
+/* Squared paper and pencil marks */
+.lp-hero {
+  background-color: var(--lp-cover);
+  background-image: linear-gradient(var(--lp-grid) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--lp-grid) 1px, transparent 1px);
+  background-size: 1.4rem 1.4rem;
+  background-position: center;
+  position: relative;
+}
+.lp-hero::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  inset-inline: 0;
+  height: .8rem;
+  background: var(--w3-bg);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='16' viewBox='0 0 400 16'%3E%3Cpath d='M0 7 12 5 25 6 34 9 42 6 59 5 62 3 76 4 89 3 95 5 113 6 117 8 129 7 151 9 155 7 182 6 194 4 217 6 225 9 242 5 266 4 273 6 293 7 306 10 328 6 337 7 343 4 361 5 366 3 385 8 400 7V16H0Z'/%3E%3C/svg%3E") center bottom / 20rem 100% repeat-x;
+}
+.lp-hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.95rem 0 2.55rem;
+}
+.lp-cover { display: block; width: 100%; height: auto; filter: drop-shadow(0 .35rem .2rem #793d2416); }
+.lp-hello {
+  color: var(--w3-red);
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  transform: rotate(-3deg);
+  transform-origin: left;
+  font: 600 1.08rem/1.5 "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  font-synthesis: weight;
+}
+.lp-hello svg, .lp-hero em svg {
+  fill: none;
+  stroke: #d04d50;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.lp-hello svg { width: 1.35rem; transform: rotate(14deg); }
+.lp-hero h1 {
+  font: bold clamp(1.7rem,4.85vw,3.05rem)/1.28 var(--book-serif);
+  letter-spacing: -.043em;
+  margin: .44rem 0 1rem;
+  font-synthesis: weight;
+  word-spacing: .005em;
+}
+.lp-hero h1 span { color: var(--w3-red); font-weight: normal; }
+.lp-hero em { display: inline-block; letter-spacing: -.02em; margin-left: .045em; font-style: normal; position: relative; }
+.lp-hero em svg { width: 106%; position: absolute; left: -2%; bottom: -.1em; height: .29em; stroke-width: 3; }
+:lang(en) .lp-hero h1 { font-size: clamp(1.4rem,4vw,2.65rem); }
+.lp-hero__sub { font-size: .86rem; color: color-mix(in srgb,var(--w3-text) 70%,var(--w3-muted)); line-height: 1.85; text-wrap: pretty; }
+.lp-actions { margin-top: 1.45rem; display: flex; gap: .75rem; }
+.lp .lp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  min-height: 2.42rem;
+  padding: .55rem 1.08rem;
+  border-radius: .65rem;
+  background: #b4363e;
+  border: 1px solid #a22d34;
+  box-shadow: 0 2px 0 #892a33;
+  color: white;
+  font: 600 .78rem/1.45 var(--w3-font);
+}
+.lp .lp-btn--light {
+  color: var(--w3-text);
+  background: var(--w3-bg);
+  box-shadow: 0 2px 0 var(--w3-line);
+  border-color: color-mix(in srgb, var(--w3-muted) 32%, var(--w3-bg));
+}
+.lp .lp-btn:hover { transform: translateY(-2px); background: #a32b35; }
+.lp .lp-btn--light:hover { background: var(--w3-surface); color: var(--w3-red); }
+.lp .lp-btn:active { transform: translateY(1px); }
+
+/* Notes and the taped-in index */
+.lp-columns {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 31%;
+  align-items: start;
+  gap: clamp(2rem,6vw,4.2rem);
+  margin-block: 2.55rem 3.2rem;
+}
+.lp h2 {
+  display: flex;
+  align-items: center;
+  gap: .47rem;
+  font: bold 1.34rem/1.5 var(--book-serif);
+  font-synthesis: weight;
+  letter-spacing: -.035em;
+  scroll-margin-top: calc(var(--lp-bar) + 1.5rem);
+}
+.lp h2 .lp-icon { color: var(--w3-red); width: 1.04em; height: 1.04em; transform: rotate(-8deg); }
+.lp-heading { display: flex; align-items: center; gap: .5rem; justify-content: space-between; }
+.lp a.lp-link {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  gap: .23rem;
+  font-size: .71rem;
+  font-weight: 500;
+  color: var(--w3-red);
+}
+.lp-link .lp-icon, .lp-reports a > .lp-icon, .lp-topics li a::after {
+  transition: transform .25s var(--w3-ease);
+}
+.lp-link:hover .lp-icon, .lp-reports a:hover > .lp-icon, .lp-topics li a:hover::after { transform: translateX(.2rem); }
+.lp .lp-link:hover { text-decoration: underline; text-underline-offset: .26em; }
+.lp-filters { display: flex; gap: 1.45rem; border-bottom: 1px solid var(--w3-line); margin-top: .6rem; }
+.lp-filters time { margin-left: auto; align-self: center; font: .64rem/1.4 var(--w3-font-mono); color: var(--w3-muted); }
+.lp-filters button {
+  padding: .48rem .1rem .6rem;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  font-size: .74rem;
+  color: var(--w3-muted);
+}
+.lp-filters button[aria-pressed="true"] { color: var(--w3-red); border-color: currentColor; font-weight: 600; }
+.lp-reports li, .lp-calendar li { border-bottom: 1px dashed var(--w3-line); }
+.lp-reports a {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: .92rem;
+  padding: .92rem .1rem;
+}
+.lp-reports a > .lp-icon { color: var(--w3-muted); margin-right: .2rem; }
+.lp-reports strong { line-height: 1.45; font-size: .9rem; font-weight: 600; }
+.lp-reports small { display: block; text-wrap: pretty; margin-top: .12rem; color: var(--w3-muted); font-size: .71rem; }
+.lp-mark {
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: .8rem;
+  color: var(--mark);
+  background: color-mix(in srgb,var(--mark) 11%,var(--w3-bg));
+}
+.lp-mark--network { --mark: #bd454d; }
+.lp-mark--bolt { --mark: #30766c; }
+.lp-mark--cube { --mark: #7753ac; }
+.lp-mark--bag { --mark: #a56124; }
+.lp-mark--chat { --mark: #4d719f; }
+[data-md-color-scheme="slate"] .lp-mark {
+  color: color-mix(in srgb,var(--mark),white 50%);
+  background: color-mix(in srgb,var(--mark) 27%,var(--w3-bg));
+}
+.lp-topics {
+  background: var(--lp-paper);
+  padding: 1.45rem 1.4rem 1.15rem;
+  box-shadow: 0 4px 14px #63301e0a, 0 2px 3px #63301e09;
+  border: 1px solid color-mix(in srgb,var(--w3-line) 75%,var(--lp-paper));
+  border-radius: .35rem;
+  position: relative;
+  margin-top: .45rem;
+}
+.lp-topics::before, .lp-postcard::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -.57rem;
+  background-color: var(--lp-tape);
+  background-image: repeating-linear-gradient(90deg,#fff4 0 .31rem,transparent .31rem .62rem),
+                    repeating-linear-gradient(#fff4 0 .31rem,transparent .31rem .62rem);
+  width: 4.9rem;
+  height: 1.13rem;
+  transform: translateX(-50%) rotate(-4deg);
+}
+.lp-topics h2 { font-size: 1.1rem; }
+.lp-topics ul { margin-block: .55rem .85rem; }
+.lp-topics li a {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  border-bottom: 1px dashed color-mix(in srgb,var(--w3-muted) 26%,transparent);
+  padding: .57rem 0;
+  font-size: .77rem;
+}
+.lp-topics li .lp-icon { color: var(--w3-muted); }
+.lp-topics li a::after {
+  content: "›";
+  font-size: 1.15rem;
+  font-weight: 300;
+  color: var(--w3-muted);
+  line-height: 1;
+  margin-left: auto;
+}
+.lp :is(.lp-reports,.lp-calendar,.lp-topics,.lp-footer) a:hover,
+.lp-reports a:hover > .lp-icon, .lp-filters button:hover, .lp-topics li a:hover .lp-icon { color: var(--w3-red); }
+
+/* Events, personal note and imprint */
+.lp-archive { padding-bottom: 3.2rem; }
+.lp-calendar { margin-top: 1.2rem; border-top: 1px solid var(--w3-line); }
+.lp-calendar a {
+  display: grid;
+  grid-template-columns: 2.8rem minmax(0, 1fr) 28% 6rem 3.5rem;
+  align-items: center;
+  gap: .7rem;
+  padding: .8rem 0;
+}
+.lp-calendar__name { font-weight: 500; }
+.lp-calendar__r, .lp-postcard b { color: var(--w3-red); font-weight: bold; }
+.lp-calendar__n, .lp-calendar__type { font-size: .72rem; color: var(--w3-muted); }
+.lp-calendar__n, .lp-calendar__date { text-align: right; }
+.lp-personal { background: var(--lp-cover); }
+.lp-pair { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); align-items: center; gap: 10%; padding-block: 3.2rem; }
+.lp-pair p { color: var(--w3-muted); margin-block: .72rem; line-height: 1.85; }
+.lp-pair .lp-link { margin: .35rem 1.2rem 0 0; }
+.lp-postcard {
+  position: relative;
+  transform: rotate(-2.5deg);
+  padding: .6rem;
+  border: 1px solid var(--w3-line);
+  border-radius: .4rem;
+  background: var(--w3-bg);
+  box-shadow: var(--book-shadow);
+  transition: transform .4s var(--w3-ease);
+  margin-right: 1rem;
+}
+.lp-postcard:hover { transform: rotate(0); }
+.lp-postcard > img:first-child { width: 100%; height: auto; display: block; border-radius: .15rem; }
+.lp-sticker { position: absolute; width: 18%; height: auto; top: -8%; right: -5%; transform: rotate(12deg); background: ivory; border-radius: 50%; padding: .16rem; }
+.lp-postcard figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .1rem; margin-top: .45rem; color: var(--w3-muted); font-size: .6rem; }
+.lp-postcard figcaption a:hover { color: var(--w3-red); }
+.lp-qr { display: grid; grid-template-columns: 6rem 1fr; column-gap: 1rem; align-items: center; }
+.lp-qr img { grid-row: span 2; width: 100%; height: auto; border-radius: .4rem; }
+.lp-qr .lp-qr__title { color: var(--w3-text); font-weight: bold; margin: 0; align-self: end; }
+.lp-qr .lp-qr__text { margin: .25rem 0 0; font-size: .68rem; align-self: start; }
+.lp-footer { background: var(--lp-cover); color: var(--w3-muted); font-size: .68rem; padding: 1.6rem 0; }
+.lp-footer__colophon { margin-bottom: 1.2rem; }
+.lp-swatch { display: inline-block; border-radius: 50%; width: .55rem; height: .55rem; background: #d40000; }
+.lp-swatch--fcb { background: #dc052d; margin-inline: .12rem .45rem; }
+.lp-footer__dir { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.2rem; padding: 1.25rem 0; border-block: 1px solid var(--w3-line); }
+.lp-footer__dir h3 { color: var(--w3-text); font-size: .75rem; }
+.lp-footer__dir li { margin-top: .35rem; }
+.lp-footer__legal { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .6rem; padding-top: 1rem; }
+
+@media (max-width: 62em) {
+  .lp-tools .lp-gh { display: none; }
+  .lp-nav__brand { font-size: .9rem; }
+  .lp-nav__links { font-size: .7rem; }
+  .lp-columns { grid-template-columns: minmax(0,1fr) 33%; gap: 1.65rem; }
+  .lp-topics { padding-inline: 1rem; }
+  .lp-hero__sub { font-size: .78rem; }
+  .lp-hero__grid { gap: 1rem; }
+  .lp-pair { gap: 6%; }
+}
+@media (max-width: 52em) {
+  body[data-md-color-scheme] { --lp-bar: 3.2rem; }
+  .lp-nav__brand { font-size: clamp(.76rem,4.08vw,.91rem); gap: .36rem; }
+  .lp-nav__brand img { width: 1.72rem; height: 1.72rem; }
+  .lp-nav__links, .lp-tools .lp-lang { display: none; }
+  .lp-nav__toggle { display: grid; margin-right: -.48rem; }
+  .lp-tools { margin: 0 0 0 auto; }
+  .lp-calendar a { grid-template-columns: 2rem minmax(0,1fr) 4.4rem; }
+  .lp-calendar__type, .lp-calendar__n { display: none; }
+  .lp-pair { grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+  .lp .lp-btn { padding-inline: .8rem; font-size: .72rem; }
+  .lp-columns { gap: 1.2rem; }
+  .lp-reports a { gap: .68rem; }
+}
+@media (max-width: 45em) {
+  .lp-hero__grid { grid-template-columns: 1fr; padding-block: 1.8rem 1.2rem; gap: 1.2rem; justify-items: center; }
+  .lp-hero__text { text-align: center; max-width: 22rem; }
+  .lp-hero h1 { font-size: clamp(1.7rem,9.3vw,2.55rem); margin: .3rem 0 .85rem; }
+  :lang(en) .lp-hero h1 { font-size: clamp(1.3rem,7.9vw,2.05rem); }
+  .lp-hello { justify-content: center; transform-origin: center; font-size: .9rem; }
+  .lp-hello svg { width: 1.1rem; }
+  .lp-hero__sub { font-size: .75rem; text-wrap: balance; }
+  .lp-actions { justify-content: center; margin-top: .95rem; gap: .55rem; }
+  .lp .lp-btn { min-height: 2.2rem; gap: .35rem; }
+  .lp-cover { width: min(86%,15rem); }
+  .lp-columns, .lp-pair { grid-template-columns: minmax(0,1fr); gap: 1.85rem; }
+  .lp-columns { margin-block: 1.55rem 2.25rem; }
+  .lp h2 { font-size: 1.12rem; }
+  .lp-topics { padding: 1.15rem; }
+  .lp-topics li a { min-height: 2.25rem; }
+  .lp-filters time { display: none; }
+  .lp-reports a { padding-block: .76rem; }
+  .lp-mark { width: 2rem; height: 2rem; border-radius: .55rem; font-size: .88rem; }
+  .lp-reports strong { font-size: .8rem; }
+  .lp-reports small { font-size: .68rem; }
+  .lp-reports a > .lp-icon { width: .9rem; margin: 0; }
+  .lp-calendar a { font-size: .72rem; gap: .5rem; }
+  .lp-archive { padding-bottom: 2.1rem; }
+  .lp-pair { padding-block: 2rem; }
+  .lp-postcard { max-width: 18rem; margin: .45rem auto; width: 93%; }
+  .lp-footer__dir { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 23em) {
+  .lp-hero h1 { font-size: 9vw; }
+  .lp-nav__brand { gap: .32rem; font-size: .68rem; }
+  .lp-nav__brand img { height: 1.55rem; width: 1.55rem; }
+  .lp-tools :is([data-w3-search],.md-header__option label), .lp-nav__toggle { width: 1.8rem; }
+  .lp-hero__sub { font-size: .7rem; }
+  .lp .lp-btn { font-size: .68rem; padding-inline: .6rem; }
+  .lp a.lp-link { font-size: .64rem; }
+  .lp h2 { font-size: 1rem; }
+  .lp-reports a { gap: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp *, .lp *::after, .lp-nav * { transition: none !important; }
+}
+</style>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+  
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.3 15.3 6 6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><g transform="rotate(-13 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3.2" d="M8 8h0m4 4h0m4 4h0"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-notes" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 8h4m-4 4h4m-4 4h4m4-8h5m-5 4h3"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 14h1m5 0h1m-7 3h1"/></symbol>
+  <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="17" r="3"/><circle cx="19" cy="17" r="3"/><path d="m10 7-4 7m8-7 4 7M8 17h8"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0m-10 1v3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11c0 5-4 8-9 8l-3-.4L3 21l1.4-5.5Q3 13 3 11c0-5 4-8 9-8s9 3 9 8Z"/><path d="M8 11h0m4 0h0m4 0h0" stroke-width="2.6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2q3 3 8 3v6q0 7-8 11-8-4-8-11V5q5 0 8-3Zm-4 9 3 3 5-5"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 7V3H9M2 12v3m20-3v3M9 12v2m6-2v2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9ZM19 2v6m-3-3h6"/></symbol>
+  <symbol id="i-contract" viewBox="0 0 24 24"><path d="M14 3H6q-2 0-2 2v14q0 2 2 2h12q2 0 2-2V9l-6-6v6h6M8 13h8m-8 4h5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></symbol>
+</svg>
+  <header class="md-header lp-nav" data-md-component="header" data-lp-nav>
+    <nav class="lp-wrap lp-nav__bar" aria-label="Main">
+      <a class="lp-nav__brand" href="../en/">
+        <img src="../assets/avatar/logo.jpg" alt="" width="44" height="44">
+        <span>Web3 Learning Wiki</span>
+      </a>
+      <ul class="lp-nav__links">
+        <li><a href="../en/start/">Start</a></li>
+        <li><a href="../en/knowledge/">Knowledge</a></li>
+        <li><a href="../en/field-notes/">Field Notes</a></li>
+        <li><a href="../en/handbook/">Grow</a></li>
+        <li><a href="../en/about/">About</a></li>
+      </ul>
+      <div class="lp-tools">
+        <button data-w3-search type="button" aria-label="Search notes" title="Search notes (/)">
+          <svg class="lp-icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+        <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+        <a class="lp-lang" href="../" hreflang="zh" aria-label="中文">中</a>
+        <a href="https://github.com/mia03ther/web3-learning-wiki" class="lp-gh md-icon" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+        </a>
+      </div>
+      <button class="lp-nav__toggle" type="button" aria-expanded="false" aria-controls="lp-menu"
+              aria-label="Open menu"
+              data-lp-open-label="Open menu"
+              data-lp-close-label="Close menu" data-lp-toggle>
+        <span></span><span></span>
+      </button>
+    </nav>
+    <div class="lp-menu" id="lp-menu" data-lp-menu hidden>
+      <ul>
+        <li><a href="../en/start/">Start</a></li>
+        <li><a href="../en/knowledge/">Knowledge</a></li>
+        <li><a href="../en/field-notes/">Field Notes</a></li>
+        <li><a href="../en/handbook/">Grow</a></li>
+        <li><a href="../en/about/">About</a></li>
+        <li><a href="../">中文</a></li>
+        <li><a href="../en/changelog/">Releases</a></li>
+      </ul>
+    </div>
+  </header>
+
+    <div class="md-container" data-md-component="container">
+      
+  <div class="lp" id="lp">
+    
+    
+    
+      
+    
+      
+    
+      
+        
+      
+    
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+    
+      
+    
+      
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+        
+      
+    
+      
+    
+      
+        
+      
+    
+      
+    
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+        
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+    <script id="lp-articles" type="application/json">["start/how-to-use/", "roadmap/learning-path/", "roadmap/courses/", "roadmap/skills-resources/", "handbook/resources/", "fundamentals/core-concepts/", "ai-web3/mcp-agents/", "devtools/ai-coding/", "field-notes/bittensor-federation-china/", "field-notes/reactive-network/", "field-notes/bittensor-study-camp/", "field-notes/ethshenzhen-2026/day1-workshops/", "field-notes/ethshenzhen-2026/day1-demos/", "field-notes/ethshenzhen-2026/vitalik-ai-security/", "field-notes/ethshenzhen-2026/day2-morning/", "field-notes/ethshenzhen-2026/day2-afternoon/", "field-notes/rustchinaconf-2026/", "field-notes/monad-hackathon/", "field-notes/pitch-night/", "field-notes/ai-web3-meetup/", "handbook/hackathon/", "handbook/internship/", "handbook/interview/", "handbook/github-site/", "roadmap/graduate-study/", "roadmap/profile/"]</script>
+    <main id="home-content"><section class="lp-hero" aria-labelledby="lp-title">
+  <div class="lp-wrap lp-hero__grid">
+    <div class="lp-hero__text">
+      <p class="lp-hello">Hi, I’m MIA_Ether <svg viewBox="0 0 36 29" aria-hidden="true"><path d="M15 25C8 19-2 8 4 5c4-3 9 4 11 9C16 6 25-2 29 3c5 5-7 19-15 23"/></svg></p>
+      <h1 id="lp-title">Web3 <span>×</span> AI <em>notebook<svg viewBox="0 0 202 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 15Q78 -2 197 7M32 18Q91 8 151 12"/></svg></em></h1>
+      <p class="lp-hero__sub">I study information systems, go to hackathons and build with AI. These are the notes I share with friends, mostly in Chinese.</p>
+      <div class="lp-actions">
+        <a class="lp-btn" href="start/"><svg class="lp-icon" aria-hidden="true"><use href="#i-book"/></svg>Start reading</a>
+        <button class="lp-btn lp-btn--light" type="button" data-lp-random hidden><svg class="lp-icon" aria-hidden="true"><use href="#i-dice"/></svg>Surprise me</button>
+      </div>
+    </div>
+    <img class="lp-cover" src="../assets/notebook-cat.webp" width="1536" height="1024" alt="A kitten in red headphones naps on a notebook beside a tiny red race car" fetchpriority="high">
+  </div>
+</section>
+
+<div class="lp-wrap lp-columns">
+  <section class="lp-latest" aria-labelledby="lp-latest">
+    <header class="lp-heading">
+      <h2 id="lp-latest"><svg class="lp-icon" aria-hidden="true"><use href="#i-notes"/></svg>Latest notes</h2>
+      <a class="lp-link" href="changelog/">Releases<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </header>
+    <div class="lp-filters" role="group" aria-label="Filter latest notes" data-lp-filters hidden>
+      <button type="button" value="all" aria-pressed="true">All</button>
+      <button type="button" value="field" aria-pressed="false">Field notes</button>
+      <button type="button" value="guide" aria-pressed="false">Career</button>
+      <time datetime="2027-01-01">2027.01.01 · v3.5.1</time>
+    </div>
+    <ol class="lp-reports" aria-live="polite">
+      <li data-type="field"><a href="../field-notes/bittensor-federation-china/#community-onboarding">
+        <span class="lp-mark lp-mark--network"><svg class="lp-icon" aria-hidden="true"><use href="#i-network"/></svg></span>
+        <span><strong>Bittensor community and mentoring</strong><small>First onboarding call, two study tracks and setup support</small></span>
+        <svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a></li>
+      <li data-type="field"><a href="../field-notes/reactive-network/#demo-day">
+        <span class="lp-mark lp-mark--bolt"><svg class="lp-icon" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+        <span><strong>Reactive Demo Day</strong><small>Seven demos, callback evidence and judge feedback</small></span>
+        <svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a></li>
+      <li data-type="field"><a href="../field-notes/monad-hackathon/#project-demos">
+        <span class="lp-mark lp-mark--cube"><svg class="lp-icon" aria-hidden="true"><use href="#i-cube"/></svg></span>
+        <span><strong>Monad project demos</strong><small>Agent spec review, budgets, on-chain games and gas costs</small></span>
+        <svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a></li>
+      <li data-type="guide"><a href="../handbook/internship/#campus-career">
+        <span class="lp-mark lp-mark--bag"><svg class="lp-icon" aria-hidden="true"><use href="#i-bag"/></svg></span>
+        <span><strong>Campus pathways and internships</strong><small>Turn career exploration into a portfolio sample</small></span>
+        <svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a></li>
+      <li data-type="guide"><a href="../handbook/interview/#practice-map">
+        <span class="lp-mark lp-mark--chat"><svg class="lp-icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
+        <span><strong>Interview practice by role</strong><small>Practice for contract, frontend and backend roles</small></span>
+        <svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a></li>
+    </ol>
+  </section>
+
+  <aside class="lp-topics" aria-labelledby="lp-topics">
+    <h2 id="lp-topics"><svg class="lp-icon" aria-hidden="true"><use href="#i-book"/></svg>By topic</h2>
+    <ul>
+      <li><a href="fundamentals/" title="Forty-odd concepts in plain words, from wallets and gas to L2"><svg class="lp-icon" aria-hidden="true"><use href="#i-cube"/></svg>Blockchain basics</a></li>
+      <li><a href="smart-contracts/" title="Where to start with Solidity, Foundry and contract security"><svg class="lp-icon" aria-hidden="true"><use href="#i-contract"/></svg>Smart contracts</a></li>
+      <li><a href="onchain-data/" title="Where data comes from, how to query it, how far to trust it"><svg class="lp-icon" aria-hidden="true"><use href="#i-chart"/></svg>On-chain data</a></li>
+      <li><a href="ai-web3/" title="Agent payments, on-chain agents, AI trading and data assets"><svg class="lp-icon" aria-hidden="true"><use href="#i-spark"/></svg>AI × Web3</a></li>
+      <li><a href="ai-web3/mcp-agents/" title="How agents call tools, pay, and get kept in check"><svg class="lp-icon" aria-hidden="true"><use href="#i-bot"/></svg>MCP and AI agents</a></li>
+      <li><a href="devtools/ai-coding/" title="Five weaknesses of LLMs, agents and harnesses, an AGENTS.md you can copy"><svg class="lp-icon" aria-hidden="true"><use href="#i-code"/></svg>AI-assisted development</a></li>
+      <li><a href="security/" title="Where to keep a wallet, cryptography in the AI era, four layers of on-chain privacy"><svg class="lp-icon" aria-hidden="true"><use href="#i-shield"/></svg>Security and privacy</a></li>
+    </ul>
+    <a class="lp-link" href="knowledge/">All topics<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </aside>
+</div>
+
+<section class="lp-wrap lp-archive" aria-labelledby="lp-season">
+  <header class="lp-heading">
+    <h2 id="lp-season"><svg class="lp-icon" aria-hidden="true"><use href="#i-calendar"/></svg>2026 events</h2>
+    <a class="lp-link" href="field-notes/">All field notes<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </header>
+  <ol class="lp-calendar">
+      <li><a href="../field-notes/bittensor-federation-china/"><span class="lp-calendar__r w3-num">R07</span><span class="lp-calendar__name">Federation Connect Shenzhen</span><span class="lp-calendar__type">Shenzhen · meetup</span><span class="lp-calendar__date w3-num">11.28</span><span class="lp-calendar__n">1 note</span></a></li>
+      <li><a href="../field-notes/reactive-network/"><span class="lp-calendar__r w3-num">R06</span><span class="lp-calendar__name">Reactive Builder Camp</span><span class="lp-calendar__type">Online study camp</span><span class="lp-calendar__date w3-num">11.16 – 29</span><span class="lp-calendar__n">1 note</span></a></li>
+      <li><a href="../field-notes/bittensor-study-camp/"><span class="lp-calendar__r w3-num">R05</span><span class="lp-calendar__name">Bittensor Study Camp #2</span><span class="lp-calendar__type">Online · completed</span><span class="lp-calendar__date w3-num">11.10 – 23</span><span class="lp-calendar__n">1 note</span></a></li>
+      <li><a href="field-notes/ethshenzhen-2026/"><span class="lp-calendar__r w3-num">R04</span><span class="lp-calendar__name">ETHShenzhen 2026</span><span class="lp-calendar__type">Conference · hackathon</span><span class="lp-calendar__date w3-num">10.24 – 25</span><span class="lp-calendar__n">5 notes</span></a></li>
+      <li><a href="field-notes/rustchinaconf-2026/"><span class="lp-calendar__r w3-num">R03</span><span class="lp-calendar__name">RustChinaConf 2026</span><span class="lp-calendar__type">Conference · volunteer</span><span class="lp-calendar__date w3-num">10.15 – 17</span><span class="lp-calendar__n">1 note</span></a></li>
+      <li><a href="field-notes/#r02"><span class="lp-calendar__r w3-num">R02</span><span class="lp-calendar__name">Monad Metropolis Shenzhen</span><span class="lp-calendar__type">Hackathon talks · demos</span><span class="lp-calendar__date w3-num">09.26</span><span class="lp-calendar__n">2 notes</span></a></li>
+      <li><a href="field-notes/ai-web3-meetup/"><span class="lp-calendar__r w3-num">R01</span><span class="lp-calendar__name">AI × Web3 Industry Meetup</span><span class="lp-calendar__type">Meetup</span><span class="lp-calendar__date w3-num">09.19</span><span class="lp-calendar__n">1 note</span></a></li>
+    </ol>
+</section>
+
+<section class="lp-personal" aria-labelledby="lp-bio">
+  <div class="lp-wrap lp-pair">
+    <div>
+      <h2 id="lp-bio">About MIA_Ether</h2>
+      <p>I was born in August 2008 and study information systems in Guangdong. I’m exploring computer science and blockchain, and looking at graduate programs in Hong Kong and Singapore.</p>
+      <p>I’m planning a winter study visit to Hong Kong and a trip to Consensus Hong Kong 2027.</p>
+      <a href="about/" class="lp-link">More about me<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <figure class="lp-postcard">
+      <img src="../assets/f1/leclerc-singapore-2025.jpg" alt="Ferrari car number 16 on track during night practice at the 2025 Singapore Grand Prix" width="1200" height="675" decoding="async">
+      <figcaption>
+        <span><b class="w3-num lp-red">No.16</b>　Leclerc · Singapore GP 2025</span>
+        <a href="https://commons.wikimedia.org/wiki/File:2025_Singapore_GP_-_Ferrari_-_Charles_Leclerc_-_FP2.jpg">Photo: Liauzh · CC BY-SA 4.0</a>
+      </figcaption>
+      <img class="lp-sticker" src="../assets/fcb/fc-bayern-munchen-logo.svg" alt="FC Bayern München crest" width="96" height="96" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section class="lp-wrap lp-pair lp-join" aria-labelledby="lp-edit">
+  <div>
+    <h2 id="lp-edit">Write with me</h2>
+    <p>Found a mistake or attended the same event? Click the pencil on an article to suggest an edit on GitHub, or send me a note and I’ll update it.</p>
+    <a class="lp-link" href="contributing/">Contributing guide<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="lp-link" href="https://github.com/mia03ther/web3-learning-wiki">GitHub repository<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+  <aside class="lp-qr" aria-labelledby="lp-qr-title">
+      <img src="../assets/contact/wechat-qr.png" alt="WeChat QR code to add MIA_Ether as a friend" width="512" height="512" loading="lazy">
+      <p class="lp-qr__title" id="lp-qr-title">A free study group</p>
+      <p class="lp-qr__text">Wiki updates land in the group first, and we talk about events and what we are learning (in Chinese). Scan to add me on WeChat, mention “Wiki”, and I will add you.</p>
+    </aside>
+</section></main>
+    
+  <footer class="lp-footer">
+    <div class="lp-wrap">
+      <p class="lp-footer__colophon">
+        <span class="lp-swatch" aria-hidden="true"></span><span class="lp-swatch lp-swatch--fcb" aria-hidden="true"></span>
+        The red here is half Ferrari Rosso Corsa, half FC Bayern red. <i>Mia san mia</i>: the club motto, Bavarian for “we are who we are”.
+      </p>
+      <nav class="lp-footer__dir" aria-label="Directory">
+        <div>
+          <h3>Start</h3>
+          <ul>
+            <li><a href="../en/start/">Start here</a></li>
+            <li><a href="../en/roadmap/learning-path/">Learning path</a></li>
+            <li><a href="../en/roadmap/courses/">Course hub</a></li>
+            <li><a href="../en/roadmap/skills-resources/">Skills & resources</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Knowledge</h3>
+          <ul>
+            <li><a href="../en/fundamentals/">Blockchain basics</a></li>
+            <li><a href="../en/security/">Security & privacy</a></li>
+            <li><a href="../en/devtools/ai-coding/">AI-assisted development</a></li>
+            <li><a href="../en/ai-web3/mcp-agents/">MCP & AI agents</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Field Notes</h3>
+          <ul>
+            <li><a href="../en/field-notes/ethshenzhen-2026/">ETHShenzhen 2026</a></li>
+            <li><a href="../en/field-notes/rustchinaconf-2026/">RustChinaConf 2026</a></li>
+            <li><a href="../en/field-notes/ai-web3-meetup/">AI × Web3 meetup</a></li>
+            <li><a href="../en/field-notes/monad-hackathon/">Monad hackathon</a></li>
+            <li><a href="../en/field-notes/pitch-night/">Pitch night</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>About</h3>
+          <ul>
+            <li><a href="../en/about/">About this wiki</a></li>
+            <li><a href="../">中文</a></li>
+        <li><a href="../en/changelog/">Releases</a></li>
+            <li><a href="../en/contributing/">Contributing</a></li>
+            <li><a href="../en/support/">Support</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="lp-footer__legal">
+        <span>CC BY-NC-SA 4.0 · MIA_Ether</span>
+        <span>
+          <a href="https://github.com/mia03ther/web3-learning-wiki">GitHub</a>
+          
+            · <a href="../">中文</a>
+          
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  </div>
+
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["announce.dismiss", "navigation.indexes", "navigation.path", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.action.edit", "content.tabs.link"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/javascripts/extra.js?v=824989b9f79b"></script>
+      
+    
+  </body>
+</html>
