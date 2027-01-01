@@ -20,7 +20,7 @@
 
 {% block extrahead %}
   {{ super() }}
-  <link rel="stylesheet" href="{{ 'assets/stylesheets/home.css' | url }}">
+  <style id="lp-layout">{{ landing_css | safe }}</style>
 {% endblock %}
 
 {% block header %}

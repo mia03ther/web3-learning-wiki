@@ -72,6 +72,9 @@ extra:
       link: https://github.com/mia03ther/web3-learning-wiki/discussions
       name: GitHub Discussions
 
+hooks:
+  - scripts/site_assets.py
+
 extra_css:
   - assets/stylesheets/extra.css
   - assets/stylesheets/reading.css

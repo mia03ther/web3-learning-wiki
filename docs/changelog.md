@@ -15,6 +15,18 @@ description: Web3 Learning Wiki 的版本发布记录：每次更新了什么内
 <div class="w3-release w3-release--latest" markdown>
 <div class="w3-release__head">
   <span class="w3-release__icon" aria-hidden="true"><img src="../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
+  <div class="w3-release__name"><b>版本 3.5.1</b><span>首页显示修复</span></div>
+  <span class="w3-release__ver">v3.5.1</span>
+  <span class="w3-release__date">2027-01-01</span>
+</div>
+- 修复再次打开[首页](index.md)时，旧缓存可能让爱心、图标和猫咪插画异常放大的问题。
+</div>
+
+## 历史版本
+
+<div class="w3-release" markdown>
+<div class="w3-release__head">
+  <span class="w3-release__icon" aria-hidden="true"><img src="../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
   <div class="w3-release__name"><b>版本 3.5.0</b><span>笔记本换了新封面</span></div>
   <span class="w3-release__ver">v3.5.0</span>
   <span class="w3-release__date">2026-12-31</span>
@@ -24,8 +36,6 @@ description: Web3 Learning Wiki 的版本发布记录：每次更新了什么内
 - [最近更新](index.md#lp-latest)可以按「现场笔记」和「成长手册」筛选，点标题就能读到新补的那一段。
 - [主题索引](index.md#lp-topics)也搬到了最近更新旁边，查概念更方便了。
 </div>
-
-## 历史版本
 
 <div class="w3-release" markdown>
 <div class="w3-release__head">

@@ -26,13 +26,13 @@ hide:
   <section class="lp-latest" aria-labelledby="lp-latest">
     <header class="lp-heading">
       <h2 id="lp-latest"><svg class="lp-icon" aria-hidden="true"><use href="#i-notes"/></svg>最近更新</h2>
-      <a class="lp-link" href="changelog/">12 月更新日志<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="lp-link" href="changelog/">更新日志<svg class="lp-icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </header>
     <div class="lp-filters" role="group" aria-label="筛选最近更新" data-lp-filters hidden>
       <button type="button" value="all" aria-pressed="true">全部</button>
       <button type="button" value="field" aria-pressed="false">现场笔记</button>
       <button type="button" value="guide" aria-pressed="false">成长手册</button>
-      <time datetime="2026-12-31">2026.12.31 · v3.5.0</time>
+      <time datetime="2027-01-01">2027.01.01 · v3.5.1</time>
     </div>
     <ol class="lp-reports" aria-live="polite">
       <li data-type="field"><a href="field-notes/bittensor-federation-china/#community-onboarding">

@@ -15,6 +15,18 @@ The group-chat announcement is taken from here. The notes themselves are in Chin
 <div class="w3-release w3-release--latest" markdown>
 <div class="w3-release__head">
   <span class="w3-release__icon" aria-hidden="true"><img src="../../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
+  <div class="w3-release__name"><b>Version 3.5.1</b><span>Homepage layout fix</span></div>
+  <span class="w3-release__ver">v3.5.1</span>
+  <span class="w3-release__date">2027-01-01</span>
+</div>
+- Fixed oversized icons and artwork on the [homepage](index.md) when a browser reused styles from an earlier release.
+</div>
+
+## Previous releases
+
+<div class="w3-release" markdown>
+<div class="w3-release__head">
+  <span class="w3-release__icon" aria-hidden="true"><img src="../../assets/avatar/logo.jpg" alt="" width="96" height="96"></span>
   <div class="w3-release__name"><b>Version 3.5.0</b><span>A new notebook cover</span></div>
   <span class="w3-release__ver">v3.5.0</span>
   <span class="w3-release__date">2026-12-31</span>
@@ -24,8 +36,6 @@ The group-chat announcement is taken from here. The notes themselves are in Chin
 - Filter [recent updates](index.md#lp-latest) to see just field notes or career guides.
 - Looking for a specific subject? Jump straight to the [topic index](index.md#lp-topics).
 </div>
-
-## Previous releases
 
 <div class="w3-release" markdown>
 <div class="w3-release__head">
