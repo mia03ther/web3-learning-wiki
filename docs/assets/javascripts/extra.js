@@ -430,12 +430,38 @@
   });
 
   // ------------------------------------------------------ entrance page
-  // The landing template (#lp) is plain HTML and CSS; only the mobile menu
-  // needs script.
   function initLanding() {
     var lp = $("#lp");
     if (!lp || lp.dataset.w3Ready) return;
     lp.dataset.w3Ready = "1";
+
+    // With scripts disabled the full list and all destinations remain available.
+    var filters = $("[data-lp-filters]", lp);
+    var notes = $$(".lp-reports li", lp);
+    if (filters && notes.length) {
+      filters.hidden = false;
+      $$("button", filters).forEach(function (button) {
+        button.addEventListener("click", function () {
+          $$("button", filters).forEach(function (option) {
+            option.setAttribute("aria-pressed", String(option === button));
+          });
+          notes.forEach(function (note) {
+            note.hidden = button.value !== "all" && note.dataset.type !== button.value;
+          });
+        });
+      });
+    }
+
+    var shuffle = $("[data-lp-random]", lp);
+    var pool = $("#lp-articles", lp);
+    var choices = pool ? JSON.parse(pool.textContent) : [];
+    if (shuffle && choices.length) {
+      shuffle.hidden = false;
+      shuffle.addEventListener("click", function () {
+        var index = Math.floor(Math.random() * choices.length);
+        location.assign(choices[index]);
+      });
+    }
 
     var toggle = $("[data-lp-toggle]");
     var menu = $("[data-lp-menu]");
@@ -454,7 +480,7 @@
         menu.hidden = false;
         void menu.offsetWidth;
         menu.classList.add("is-open");
-        restore = isolate([lp, $(".lp-footer"), $(".lp-nav__brand"), $(".lp-nav__links")]);
+        restore = isolate([lp, $(".lp-tools"), $(".lp-nav__brand"), $(".lp-nav__links")]);
         (links[0] || toggle).focus();
       } else {
         menu.classList.remove("is-open");

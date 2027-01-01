@@ -74,7 +74,6 @@ extra:
 
 extra_css:
   - assets/stylesheets/extra.css
-  - assets/stylesheets/home.css
   - assets/stylesheets/reading.css
   - assets/stylesheets/plush.css
 

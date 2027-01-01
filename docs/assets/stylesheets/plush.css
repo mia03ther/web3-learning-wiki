@@ -40,7 +40,6 @@ body[data-md-color-scheme="slate"] {
 }
 
 /* Keep the two palettes in step while allowing the cover to be more tactile. */
-body[data-md-color-scheme]:has(#lp),
 body[data-md-color-scheme]:not(:has(#lp)) {
   --w3-bg: var(--book-paper);
   --w3-surface: color-mix(in srgb, var(--book-paper) 80%, var(--book-fabric));
@@ -66,110 +65,6 @@ body[data-md-color-scheme]:not(:has(#lp)) {
   background-blend-mode: multiply;
 }
 
-/* A textile cover with one sheet of cream paper on it. The top bar is the
-   sheet's top edge (it stays pinned while scrolling), the footer is its
-   bottom, and the photo is tucked in with washi tape. */
-body:has(#lp) .lp {
-  background: var(--book-paper);
-  border: 1px solid var(--book-paper-edge);
-  border-top: 0;
-  border-radius: 0 0 var(--book-page-radius) var(--book-page-radius);
-  box-shadow: var(--book-shadow);
-  margin: 0 auto var(--book-margin);
-  width: var(--book-sheet);
-}
-
-.lp-wrap {
-  margin: 0;
-  max-width: none;
-  padding: 0 var(--book-page-gutter);
-}
-
-.lp-nav {
-  background-color: var(--book-paper);
-  border: 1px solid var(--book-paper-edge);
-  border-bottom: 1px dashed var(--book-thread);
-  border-radius: var(--book-page-radius) var(--book-page-radius) 0 0;
-  box-shadow: none;
-  left: auto;
-  margin: var(--book-margin) auto 0;
-  position: sticky;
-  right: auto;
-  top: 0;
-  width: var(--book-sheet);
-}
-
-.lp-nav__bar {
-  max-width: none;
-  padding: 0 var(--book-page-gutter);
-}
-
-.lp-nav__brand img {
-  border: 2px solid var(--book-paper);
-  box-shadow: 0 0 0 1px var(--book-thread), 0 2px 4px #6e382e25;
-}
-
-.lp-nav__brand span,
-.lp-nav__links a {
-  color: var(--book-ink);
-}
-
-.lp-hero {
-  padding: 3rem 0;
-}
-
-.lp-hero__text {
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  min-width: 0;
-  padding: 0;
-}
-
-.lp-postcard::before {
-  background: color-mix(in srgb, var(--book-red-soft) 78%, var(--book-paper));
-  border-left: 1px dashed var(--book-thread);
-  border-right: 1px dashed var(--book-thread);
-  box-shadow: 0 1px 2px #6e382e16;
-  content: "";
-  height: 1.2rem;
-  left: 1.3rem;
-  opacity: .92;
-  pointer-events: none;
-  position: absolute;
-  top: -.55rem;
-  transform: rotate(-5deg);
-  width: 4.2rem;
-  z-index: 1;
-}
-
-.lp-hero__title {
-  font-family: var(--book-serif);
-  font-size: 2.4rem;
-  font-weight: 400;
-  letter-spacing: -.045em;
-  line-height: 1.45;
-}
-
-.lp-hero__sub {
-  font-family: var(--book-serif);
-  font-size: .85rem;
-  line-height: 1.95;
-  margin-top: .9rem;
-}
-
-.lp-hero__grid {
-  gap: 2.4rem;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr);
-}
-
-.lp-hero__actions {
-  column-gap: 1rem;
-  margin-top: 1.2rem;
-}
-
-.lp-btn,
 .md-typeset .w3-btn--primary {
   background-color: #a52f43;
   background-image: var(--book-fleece);
@@ -182,180 +77,6 @@ body:has(#lp) .lp {
   outline: 1px dashed #f4c6c59c;
   outline-offset: -5px;
   padding: .65rem 1.15rem;
-}
-
-.lp-btn:hover,
-.lp-btn:focus-visible {
-  background-color: #ba3b50;
-  box-shadow: inset 0 1px 2px #ffe2d580, inset 0 -2px 3px #63203655, 0 2px 0 #713142, 0 4px 8px #71314226;
-}
-
-.lp-link {
-  font-size: .73rem;
-}
-
-.lp-postcard {
-  background: var(--book-paper);
-  border: 1px solid var(--book-paper-edge);
-  border-radius: .7rem;
-  box-shadow: var(--book-shadow);
-  padding: .65rem .65rem .8rem;
-}
-
-.lp-postcard::before {
-  left: 35%;
-  transform: rotate(4deg);
-  width: 3.4rem;
-}
-
-.lp-postcard .lp-sticker {
-  background: #fffaf1;
-  border: 1px dashed #cda4a0;
-  box-shadow: 0 2px 0 #cda4a0, 0 4px 7px #71314230;
-  padding: .25rem;
-}
-
-.lp-section {
-  background: transparent;
-  border-top: 1px dashed var(--book-thread);
-  margin: 0;
-  max-width: none;
-  padding: 3rem 0;
-}
-
-.lp-hero + .lp-section {
-  border-radius: 0;
-  box-shadow: none;
-}
-
-.lp-section--alt {
-  background: transparent;
-}
-
-.lp-h2 {
-  font-family: var(--book-serif);
-  font-size: 1.9rem;
-  font-weight: 400;
-  line-height: 1.55;
-}
-
-.lp-round__no {
-  color: var(--book-red);
-  font-size: 2.5rem;
-  margin-bottom: .8rem;
-}
-
-.lp-reports,
-.lp-list,
-.lp-calendar {
-  border-top: 1px dashed var(--book-thread);
-}
-
-.lp-reports li,
-.lp-list li,
-.lp-calendar li {
-  border-bottom: 1px dashed var(--book-thread);
-}
-
-.lp-reports__t,
-.lp-list__t,
-.lp-calendar__name {
-  font-family: var(--book-serif);
-  font-weight: 400;
-}
-
-.lp-calendar__r {
-  background: var(--book-red-soft);
-  border: 1px dashed var(--book-thread);
-  border-radius: .5rem;
-  color: var(--book-red);
-  padding: .15rem .4rem;
-}
-
-/* The footer lives inside the sheet, below a stitched line. */
-.lp-footer {
-  background: transparent;
-  border: 0;
-  border-top: 1px dashed var(--book-thread);
-  border-radius: 0;
-  box-shadow: none;
-  margin: 0;
-  max-width: none;
-  width: auto;
-}
-
-.lp-footer__colophon {
-  font-family: var(--book-serif);
-  font-size: .7rem;
-  line-height: 2;
-}
-
-.lp-menu {
-  background-color: var(--book-paper);
-}
-
-.lp-menu a {
-  font-family: var(--book-serif);
-  font-weight: 400;
-}
-
-/* Home: a small "planning" line under the intro, and the study-group QR card
-   beside the invitation to edit. */
-.lp-hero__now {
-  color: var(--book-muted);
-  font-size: .7rem;
-  line-height: 1.8;
-  margin-top: .8rem;
-}
-
-.lp-hero__now span {
-  border: 1px dashed var(--book-thread);
-  border-radius: .4rem;
-  color: var(--book-red);
-  margin-right: .5rem;
-  padding: .05rem .4rem;
-}
-
-.lp-join {
-  align-items: center;
-  display: grid;
-  gap: 2.4rem;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 13rem);
-}
-
-.lp-join .lp-head {
-  margin-bottom: 0;
-}
-
-.lp-qr {
-  background: var(--book-paper);
-  border: 1px dashed var(--book-thread);
-  border-radius: .8rem;
-  box-shadow: 0 2px 0 var(--book-paper-edge);
-  padding: .8rem .8rem 1rem;
-  text-align: center;
-}
-
-.lp-qr img {
-  border-radius: .4rem;
-  display: block;
-  height: auto;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.lp-qr__title {
-  color: var(--book-ink);
-  font-family: var(--book-serif);
-  font-size: .9rem;
-  margin-top: .6rem;
-}
-
-.lp-qr__text {
-  color: var(--book-muted);
-  font-size: .65rem;
-  line-height: 1.7;
-  margin-top: .3rem;
 }
 
 /* The navigation is the fabric binding; it never textures the article text. */
@@ -517,7 +238,7 @@ body:has(#lp) .lp {
   border-top: 1px dashed var(--book-thread);
 }
 
-/* Reading pages are the same single sheet as the home page: the banner, the
+/* Reading pages share a single sheet. The banner, the
    top bar, the article with its contents column and the footer share one
    width and join without gaps, with the same fabric margin around them.
    The article and the contents are no longer separate cards. */
@@ -619,20 +340,6 @@ body:not(:has(#lp)) .md-sidebar--secondary .md-nav--secondary {
   }
 }
 
-@media screen and (max-width: 52em) {
-  .lp-hero__grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .lp-hero__text {
-    max-width: none;
-  }
-
-  .lp-hero__title {
-    font-size: 2.2rem;
-  }
-}
-
 @media screen and (max-width: 45.875em) {
   :root {
     --book-page-gutter: 1.1rem;
@@ -640,40 +347,6 @@ body:not(:has(#lp)) .md-sidebar--secondary .md-nav--secondary {
     --book-margin: .6rem;
   }
 
-  .lp-wrap,
-  .lp-nav__bar {
-    padding: 0 var(--book-page-gutter);
-  }
-
-  .lp-hero {
-    padding: 2.2rem 0;
-  }
-
-  .lp-hero__text {
-    padding: 0;
-  }
-
-  .lp-join {
-    gap: 1.6rem;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .lp-qr {
-    max-width: 15rem;
-  }
-
-  .lp-hero__title {
-    font-size: 1.65rem;
-  }
-
-  .lp-h2 {
-    font-size: 1.4rem;
-  }
-
-  .lp-section {
-    padding-top: 2.2rem;
-    padding-bottom: 2.2rem;
-  }
 }
 
 @media screen and (max-width: 59.984375em) {

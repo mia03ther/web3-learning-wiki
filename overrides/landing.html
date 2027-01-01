@@ -18,23 +18,38 @@
 
 {% block announce %}{% endblock %}
 
+{% block extrahead %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/stylesheets/home.css' | url }}">
+{% endblock %}
+
 {% block header %}
-  {# Keep Material's saved theme in sync with the reading pages. #}
-  <div hidden>{% include "partials/palette.html" %}</div>
-  {% include "partials/javascripts/palette.html" %}
-  <header class="lp-nav" data-md-component="header" data-lp-nav>
-    <nav class="lp-nav__bar" aria-label="{{ t('主导航', 'Main') }}">
+  {% include "partials/home-icons.html" %}
+  <header class="md-header lp-nav" data-md-component="header" data-lp-nav>
+    <nav class="lp-wrap lp-nav__bar" aria-label="{{ t('主导航', 'Main') }}">
       <a class="lp-nav__brand" href="{{ home() }}">
-        <img src="{{ config.theme.logo | url }}" alt="" width="64" height="64" decoding="async">
+        <img src="{{ config.theme.logo | url }}" alt="" width="44" height="44">
         <span>Web3 Learning Wiki</span>
       </a>
       <ul class="lp-nav__links">
         <li><a href="{{ home() }}start/">{{ t('入门', 'Start') }}</a></li>
         <li><a href="{{ home() }}knowledge/">{{ t('知识库', 'Knowledge') }}</a></li>
         <li><a href="{{ home() }}field-notes/">{{ t('现场笔记', 'Field Notes') }}</a></li>
-        <li><a href="{{ home() }}handbook/">{{ t('成长', 'Grow') }}</a></li>
+        <li><a href="{{ home() }}handbook/">{{ t('成长手册', 'Grow') }}</a></li>
         <li><a href="{{ home() }}about/">{{ t('关于', 'About') }}</a></li>
       </ul>
+      <div class="lp-tools">
+        <button data-w3-search type="button" aria-label="{{ t('搜索笔记', 'Search notes') }}" title="{{ t('搜索笔记', 'Search notes') }} (/)">
+          <svg class="lp-icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        {% include "partials/search.html" %}
+        {% include "partials/palette.html" %}
+        {% include "partials/javascripts/palette.html" %}
+        <a class="lp-lang" href="{{ base_url }}/{{ t('en/', '') }}" hreflang="{{ t('en', 'zh') }}" aria-label="{{ t('English', '中文') }}">{{ t('EN', '中') }}</a>
+        <a href="{{ config.repo_url }}" class="lp-gh md-icon" aria-label="GitHub">
+          {% include ".icons/fontawesome/brands/github.svg" %}
+        </a>
+      </div>
       <button class="lp-nav__toggle" type="button" aria-expanded="false" aria-controls="lp-menu"
               aria-label="{{ t('打开菜单', 'Open menu') }}"
               data-lp-open-label="{{ t('打开菜单', 'Open menu') }}"
@@ -47,8 +62,9 @@
         <li><a href="{{ home() }}start/">{{ t('入门', 'Start') }}</a></li>
         <li><a href="{{ home() }}knowledge/">{{ t('知识库', 'Knowledge') }}</a></li>
         <li><a href="{{ home() }}field-notes/">{{ t('现场笔记', 'Field Notes') }}</a></li>
-        <li><a href="{{ home() }}handbook/">{{ t('成长', 'Grow') }}</a></li>
+        <li><a href="{{ home() }}handbook/">{{ t('成长手册', 'Grow') }}</a></li>
         <li><a href="{{ home() }}about/">{{ t('关于', 'About') }}</a></li>
+        <li><a href="{{ base_url }}/{{ t('en/', '') }}">{{ t('English', '中文') }}</a></li>
         <li><a href="{{ home() }}changelog/">{{ t('版本发布', 'Releases') }}</a></li>
       </ul>
     </div>
@@ -58,11 +74,17 @@
 {% block tabs %}{% endblock %}
 {% block site_nav %}{% endblock %}
 
-{# One sheet of paper: the page content and the footer share #lp, and the top
-   bar sits flush on top of it, all at the same width. #}
 {% block hero %}
   <div class="lp" id="lp">
-    {{ page.content }}
+    {# Use real article URLs for shuffle, omitting directory and project pages. #}
+    {% set pool = namespace(urls=[]) %}
+    {% for note in nav.pages %}
+      {% if note.file.name != "index" and "/" in note.file.src_uri and note.file.name not in ["changelog", "contributing"] %}
+        {% set pool.urls = pool.urls + [note.url | url] %}
+      {% endif %}
+    {% endfor %}
+    <script id="lp-articles" type="application/json">{{ pool.urls | tojson }}</script>
+    <main id="home-content">{{ page.content }}</main>
     {{ lp_footer() }}
   </div>
 {% endblock %}
@@ -112,7 +134,8 @@
           <h3>{{ t('关于', 'About') }}</h3>
           <ul>
             <li><a href="{{ home() }}about/">{{ t('关于这个 Wiki', 'About this wiki') }}</a></li>
-            <li><a href="{{ home() }}changelog/">{{ t('版本发布', 'Releases') }}</a></li>
+            <li><a href="{{ base_url }}/{{ t('en/', '') }}">{{ t('English', '中文') }}</a></li>
+        <li><a href="{{ home() }}changelog/">{{ t('版本发布', 'Releases') }}</a></li>
             <li><a href="{{ home() }}contributing/">{{ t('贡献指南', 'Contributing') }}</a></li>
             <li><a href="{{ home() }}support/">{{ t('支持这个 Wiki', 'Support') }}</a></li>
           </ul>

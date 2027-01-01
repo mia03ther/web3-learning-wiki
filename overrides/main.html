@@ -10,10 +10,10 @@
   {% set is_en = page and page.url and page.url.startswith("en/") %}
   <div class="w3-banner">
     {% if is_en %}
-      <b>Version 3.4.5</b> · December updates and new reading tools.
+      <b>Version 3.5.0</b> · Filter recent notes or open a random one.
       <a href="{{ base_url.rstrip('/') }}/en/changelog/">See what changed ›</a>
     {% else %}
-      <b>版本 3.4.5</b> · 12 月更新与长文阅读工具。
+      <b>版本 3.5.0</b> · 首页换了新封面，可以按分类找笔记，也能随手翻一篇。
       <a href="{{ base_url.rstrip('/') }}/changelog/">看看更新 ›</a>
     {% endif %}
   </div>
